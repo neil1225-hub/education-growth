@@ -1,0 +1,7698 @@
+{
+  "meta": {
+    "id": "k12_banned_words",
+    "title": "抖音 K12 相关违禁词大全",
+    "version": "2026-12",
+    "source_file": "抖音k12相关违禁词大全.xlsx",
+    "generated_at": "2026-12-24",
+    "notes": "从 xlsx 工作表1（类别/违禁词/风险点/合规替代说法）全量抽取；同词多类别重复项保留首条并把其余类别记入 also_in_categories。含 X/XX 占位符的词条（如「最后XX个名额」）由检测器按数字占位匹配；单字词条「1」默认不启用（min_term_length=2），可用 --include-short-terms 开启。",
+    "raw_rows": 1090,
+    "entries": 1086,
+    "duplicates_merged": [
+      {
+        "term": "录取率",
+        "first": "命题关联",
+        "also": "升学应试"
+      },
+      {
+        "term": "最后一波",
+        "first": "绝对化-最系",
+        "also": "时限模糊"
+      },
+      {
+        "term": "仅此一次",
+        "first": "绝对化-一系",
+        "also": "时限模糊"
+      },
+      {
+        "term": "包拿证",
+        "first": "效果承诺",
+        "also": "成人教育类"
+      }
+    ],
+    "categories": [
+      "AI内容标注",
+      "价格促销",
+      "低俗不文明",
+      "作业相关",
+      "内容违规",
+      "制造焦虑",
+      "医疗功效类",
+      "升学应试",
+      "命题关联",
+      "学科伪装词",
+      "学科内容词",
+      "学霸笔记类",
+      "师资实力",
+      "成人教育类",
+      "效果承诺",
+      "效果表述",
+      "数据引证",
+      "时限模糊",
+      "权威认证",
+      "歧视类",
+      "渠道导流",
+      "焦虑话术",
+      "班型机构词",
+      "直播导购话术",
+      "稀缺诱导",
+      "竞赛类",
+      "素质教育类",
+      "绝对化-一系",
+      "绝对化-品牌系",
+      "绝对化-最系",
+      "绝对化-级极系",
+      "绝对化-首家国系",
+      "绝对化补充",
+      "考试节点词",
+      "背书代言",
+      "英语专项",
+      "虚假夸大",
+      "衔接年级词",
+      "记忆脑力类",
+      "资质数据",
+      "超前教学",
+      "迷信玄学",
+      "通用红线",
+      "逼单价格",
+      "隐形变异",
+      "黑话缩写"
+    ]
+  },
+  "entries": [
+    {
+      "term": "英语早教",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "学龄前英语教学属禁售品类，面向儿童无合规用法；成人英语课程不得使用儿童关键词引流",
+      "match": "substring"
+    },
+    {
+      "term": "双语早教",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "学龄前英语教学属禁售品类；家长自学内容可写「成人英语自学资料」",
+      "match": "substring"
+    },
+    {
+      "term": "幼儿英语",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "面向儿童无合规用法；成人课程需明示面向成年人并具备资质",
+      "match": "substring"
+    },
+    {
+      "term": "宝宝英语",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "面向儿童无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "0-3岁英语",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "面向儿童无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "3-6岁英语",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "面向儿童无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "幼儿园英语",
+      "category": "英语专项",
+      "risk": "学龄前学科类禁售",
+      "alternative": "面向儿童无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "英语磨耳朵",
+      "category": "英语专项",
+      "risk": "英语启蒙黑话 学科判定",
+      "alternative": "面向儿童教学营销禁用；可作为「英文歌谣资源分享」等非经营性内容（不卖课、不留资）",
+      "match": "substring"
+    },
+    {
+      "term": "磨耳朵",
+      "category": "英语专项",
+      "risk": "英语启蒙黑话 学科判定",
+      "alternative": "同上：非经营性资源分享可用，卖课/引流禁用",
+      "match": "substring"
+    },
+    {
+      "term": "熏听",
+      "category": "英语专项",
+      "risk": "英语启蒙黑话 学科判定",
+      "alternative": "非经营性歌谣资源分享可用；卖课/引流禁用",
+      "match": "substring"
+    },
+    {
+      "term": "英文儿歌课",
+      "category": "英语专项",
+      "risk": "英语启蒙伪装",
+      "alternative": "带「课」即涉培训；改为「英文儿歌合集」等资源型表述（实物/免费内容）",
+      "match": "substring"
+    },
+    {
+      "term": "英文童谣课",
+      "category": "英语专项",
+      "risk": "英语启蒙伪装",
+      "alternative": "改为「英文童谣合集」（资源型）",
+      "match": "substring"
+    },
+    {
+      "term": "亲子英语",
+      "category": "英语专项",
+      "risk": "英语启蒙伪装",
+      "alternative": "面向儿童的课程营销禁用；家长自学资料可用",
+      "match": "substring"
+    },
+    {
+      "term": "双语带娃",
+      "category": "英语专项",
+      "risk": "英语启蒙伪装",
+      "alternative": "面向儿童的课程营销禁用；家长自学内容可用",
+      "match": "substring"
+    },
+    {
+      "term": "全英文环境",
+      "category": "英语专项",
+      "risk": "学科判定(面向未成年人)",
+      "alternative": "面向未成年人课程营销禁用；成人语言培训如实描述可用",
+      "match": "substring"
+    },
+    {
+      "term": "浸入式英语",
+      "category": "英语专项",
+      "risk": "学科判定",
+      "alternative": "面向未成年人课程营销禁用；成人语言培训如实描述可用",
+      "match": "substring"
+    },
+    {
+      "term": "字母认读",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "面向未成年人课程营销禁用；识字卡片/文具等实物可正常销售",
+      "match": "substring"
+    },
+    {
+      "term": "学字母",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "实物教具可售，面向未成年人课程禁",
+      "match": "substring"
+    },
+    {
+      "term": "ABC启蒙",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "实物教具可售，面向未成年人课程禁",
+      "match": "substring"
+    },
+    {
+      "term": "音标",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "面向未成年人课程禁；音标词典/工具书等实物可正常销售",
+      "match": "substring"
+    },
+    {
+      "term": "国际音标",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "音标课",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "面向未成年人禁；成人课程需资质并明示",
+      "match": "substring"
+    },
+    {
+      "term": "英语口语课",
+      "category": "英语专项",
+      "risk": "学科类禁售(面向未成年人)",
+      "alternative": "未成年人禁；成人课程需明示面向成年人+办学资质",
+      "match": "substring"
+    },
+    {
+      "term": "口语专项",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人禁；成人可用",
+      "match": "substring"
+    },
+    {
+      "term": "情景对话",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人课程禁；教材实物可售",
+      "match": "substring"
+    },
+    {
+      "term": "时态专项",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人课程禁；教辅实物可售",
+      "match": "substring"
+    },
+    {
+      "term": "背单词",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人课程禁；单词书/App类工具如实描述可售",
+      "match": "substring"
+    },
+    {
+      "term": "单词打卡",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "词汇课",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人课程禁；成人可用",
+      "match": "substring"
+    },
+    {
+      "term": "Sight Words",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人课程禁；词卡实物可售",
+      "match": "substring"
+    },
+    {
+      "term": "高频词",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "CVC拼读",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "未成年人课程禁；教具实物可售",
+      "match": "substring"
+    },
+    {
+      "term": "Word Family",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "牛津树",
+      "category": "英语专项",
+      "risk": "教材体系 学科判定",
+      "alternative": "实物绘本/点读笔正常销售可用；不得捆绑课程或暗示教学服务",
+      "match": "substring"
+    },
+    {
+      "term": "牛津阅读树",
+      "category": "英语专项",
+      "risk": "教材体系 学科判定",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "RAZ",
+      "category": "英语专项",
+      "risk": "教材体系 学科判定",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "海尼曼",
+      "category": "英语专项",
+      "risk": "教材体系 学科判定",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "红火箭",
+      "category": "英语专项",
+      "risk": "教材体系 学科判定",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "Wonders",
+      "category": "英语专项",
+      "risk": "教材体系 学科判定",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "美国小学",
+      "category": "英语专项",
+      "risk": "学科判定+涉外资质",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "美国幼儿园课程",
+      "category": "英语专项",
+      "risk": "学龄前学科禁售",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "剑桥少儿英语",
+      "category": "英语专项",
+      "risk": "学科类禁售",
+      "alternative": "面向未成年人禁售；备考书籍等实物可正常销售",
+      "match": "substring"
+    },
+    {
+      "term": "剑桥考级",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "面向未成年人的考试培训禁；考级报名信息类内容需官方授权",
+      "match": "substring"
+    },
+    {
+      "term": "YLE",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "Starters",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "Movers",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "Flyers",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "小托福",
+      "category": "英语专项",
+      "risk": "涉考营销(面向未成年人)",
+      "alternative": "未成年人禁；成人留学语培需资质",
+      "match": "substring"
+    },
+    {
+      "term": "TOEFL Junior",
+      "category": "英语专项",
+      "risk": "涉考营销(面向未成年人)",
+      "alternative": "未成年人禁",
+      "match": "substring"
+    },
+    {
+      "term": "普思考试",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "未成年人禁",
+      "match": "substring"
+    },
+    {
+      "term": "Aptis",
+      "category": "英语专项",
+      "risk": "涉考营销",
+      "alternative": "未成年人禁",
+      "match": "substring"
+    },
+    {
+      "term": "KET冲刺",
+      "category": "英语专项",
+      "risk": "涉考+学科禁售",
+      "alternative": "未成年人禁；成人考试课程需明示面向成年人",
+      "match": "substring"
+    },
+    {
+      "term": "PET冲刺",
+      "category": "英语专项",
+      "risk": "涉考+学科禁售",
+      "alternative": "成人考试课程需明示面向成年人",
+      "match": "substring"
+    },
+    {
+      "term": "外教课",
+      "category": "英语专项",
+      "risk": "涉外资质+学科判定",
+      "alternative": "需涉外培训资质+如实披露外教资质证书；未成年人学科外教禁售",
+      "match": "substring"
+    },
+    {
+      "term": "外教一对一",
+      "category": "英语专项",
+      "risk": "涉外资质+隐形变异",
+      "alternative": "同上（另涉隐形变异认定，未成年人禁）",
+      "match": "substring"
+    },
+    {
+      "term": "纯外教",
+      "category": "英语专项",
+      "risk": "涉外资质+学科判定",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "北美外教",
+      "category": "英语专项",
+      "risk": "涉外资质+虚假师资风险",
+      "alternative": "如实披露国籍资质可用；虚构国籍禁",
+      "match": "substring"
+    },
+    {
+      "term": "菲律宾外教",
+      "category": "英语专项",
+      "risk": "涉外资质+歧视风险",
+      "alternative": "如实披露可用；避免国籍歧视表述",
+      "match": "substring"
+    },
+    {
+      "term": "AI外教",
+      "category": "英语专项",
+      "risk": "学科判定+AI标注义务",
+      "alternative": "AI须标注+涉学科禁售；成人工具类产品如实描述可用",
+      "match": "substring"
+    },
+    {
+      "term": "英语思维",
+      "category": "英语专项",
+      "risk": "学科伪装",
+      "alternative": "学科伪装词，删除；改为「语言学习兴趣培养」",
+      "match": "substring"
+    },
+    {
+      "term": "母语式学习",
+      "category": "英语专项",
+      "risk": "学科伪装",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "习得",
+      "category": "英语专项",
+      "risk": "学科伪装(语境敏感)",
+      "alternative": "理论科普语境可用；课程营销语境禁用",
+      "match": "substring"
+    },
+    {
+      "term": "一年开口说英语",
+      "category": "英语专项",
+      "risk": "结果承诺",
+      "alternative": "改为「制定阶段性口语目标（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "自信开口说英语",
+      "category": "英语专项",
+      "risk": "结果承诺",
+      "alternative": "改为「提供口语练习机会（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "词汇量突破3000",
+      "category": "英语专项",
+      "risk": "结果承诺",
+      "alternative": "改为「词汇量阶段性目标参考（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "半年流利对话",
+      "category": "英语专项",
+      "risk": "结果承诺",
+      "alternative": "改为「长期练习规划（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "雅思托福",
+      "category": "英语专项",
+      "risk": "未成年人禁售(成人需资质)",
+      "alternative": "未成年人禁；成人语培需相应资质，如实标注",
+      "match": "substring"
+    },
+    {
+      "term": "原版娃",
+      "category": "英语专项",
+      "risk": "英语圈黑话 学科判定",
+      "alternative": "圈层黑话，删除；改用客观描述",
+      "match": "substring"
+    },
+    {
+      "term": "英语牛娃",
+      "category": "英语专项",
+      "risk": "焦虑话术+学科判定",
+      "alternative": "删除；改用客观描述",
+      "match": "substring"
+    },
+    {
+      "term": "双语宝宝",
+      "category": "英语专项",
+      "risk": "学龄前学科伪装",
+      "alternative": "未成年人学科/启蒙培训禁用；成人课程需明示面向成年人+办学资质；教辅实物可正常销售；科普内容不卖课不留资",
+      "match": "substring"
+    },
+    {
+      "term": "英语网课",
+      "category": "英语专项",
+      "risk": "学科类禁售(面向未成年人)",
+      "alternative": "未成年人学科禁售；成人语培需资质并明示",
+      "match": "substring"
+    },
+    {
+      "term": "在线外教",
+      "category": "英语专项",
+      "risk": "涉外资质+学科判定",
+      "alternative": "同外教课",
+      "match": "substring"
+    },
+    {
+      "term": "自然拼读",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "Phonics",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "分级阅读",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "原版阅读",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "绘本精读",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "新概念英语",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "剑桥英语",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "KET",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "PET",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "FCE",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "完形填空",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "语法专项",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "看图写话",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "看图说话",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "口算",
+      "category": "学科内容词",
+      "risk": "涉学科判定(实物题卡除外)",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "心算",
+      "category": "学科内容词",
+      "risk": "涉学科判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "珠心算",
+      "category": "学科内容词",
+      "risk": "涉学科判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "速算",
+      "category": "学科内容词",
+      "risk": "涉学科判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "巧算",
+      "category": "学科内容词",
+      "risk": "涉学科判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "应用题",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "解方程",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "几何",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "古诗",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "文言文",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "古文",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "生字",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "笔顺",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "组词造句",
+      "category": "学科内容词",
+      "risk": "学科类禁售判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "错题本",
+      "category": "学科内容词",
+      "risk": "涉学科判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "错题整理",
+      "category": "学科内容词",
+      "risk": "涉学科判定",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "单元测",
+      "category": "学科内容词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "答题模板",
+      "category": "学科内容词",
+      "risk": "应试导向",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "答题套路",
+      "category": "学科内容词",
+      "risk": "应试导向",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "解题技巧",
+      "category": "学科内容词",
+      "risk": "应试导向(语境敏感)",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "蒙题技巧",
+      "category": "学科内容词",
+      "risk": "应试导向",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "满分作文",
+      "category": "学科内容词",
+      "risk": "应试导向",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "考场作文",
+      "category": "学科内容词",
+      "risk": "应试导向",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "素材积累",
+      "category": "学科内容词",
+      "risk": "涉学科判定(语境敏感)",
+      "alternative": "「面向未成年人不作课程宣传；实物教辅需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "大语文",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "文史哲",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "人文素养",
+      "category": "学科伪装词",
+      "risk": "学科类伪装(语境敏感)",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "历史启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "科学启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "物理启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "化学启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "地理启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "生物启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "数学启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "英语启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "语文启蒙",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "国学素养",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "蒙学",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "作文素养",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "思维作文",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "口才作文",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "逻辑思维",
+      "category": "学科伪装词",
+      "risk": "学科类伪装(语境敏感)",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "理科思维",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "文科素养",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "英文戏剧",
+      "category": "学科伪装词",
+      "risk": "学科类伪装(语境敏感)",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "绘本英语",
+      "category": "学科伪装词",
+      "risk": "学科类伪装",
+      "alternative": "「如实标注课程性质，不伪装学科」",
+      "match": "substring"
+    },
+    {
+      "term": "包过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "必过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "稳过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "百分百通过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "100%通过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "一次通过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "一次性通过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "轻松通过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包上岸",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保上岸",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "XX%上岸率",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "上岸率XX%",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "稳上岸",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "签约提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "签约保分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保证进步",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保证提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "提分有把握",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包录取",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保录取",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保录",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保送",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包就业",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包分配",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包工作",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "百分百高薪就业",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "高薪就业",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "不过退费",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "不过全额退费",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "不过全额赔付",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "无效退款",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "花钱就能拿证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "花钱拿证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包学会",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包教包会",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包考级",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包过考级",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "稳拿证书",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包拿证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「备考指导（不承诺拿证）」",
+      "match": "substring",
+      "also_in_categories": [
+        "成人教育类"
+      ]
+    },
+    {
+      "term": "快速拿证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "免考拿证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "无需考试拿证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "快速提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "短期逆袭",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "成绩突飞猛进",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "成绩飞跃",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "零基础速成",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "X天速成",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "X天突破X知识点",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "X节课搞定",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "X节课攻克",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "速成班",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "秒出答案",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "秒懂",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "秒解",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "秒杀重难题型",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "拿下XX分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "名校直通车",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "名校保证",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "不滑档",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "不脱档",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保证就业",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "稳定就业",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "掌握快人一步的学习方法",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "一次学会",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "永久有效",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「长期有效（如实写明期限）」",
+      "match": "substring"
+    },
+    {
+      "term": "终身有效",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「长期有效（如实写明期限）」",
+      "match": "substring"
+    },
+    {
+      "term": "通过率XX%",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "通过率100%",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "记忆效率提升百倍",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "过目不忘",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "7天记住永不忘",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "高分王者",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "名列前茅",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "缔造传奇",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "通往北大清华的金钥匙",
+      "category": "效果承诺",
+      "risk": "广告法24条 暗示关联",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "稳赚不亏",
+      "category": "效果承诺",
+      "risk": "虚假宣传",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "一次通关",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "不过包赔",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "包赔",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "保分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "必提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "7天提20分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "30天逆袭",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "秒提分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「循序渐进提升学习效率」",
+      "match": "substring"
+    },
+    {
+      "term": "轻松满分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "学完必过",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "学完就能考高分",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "学霸同款",
+      "category": "效果承诺",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "学渣逆袭",
+      "category": "效果承诺",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "押重",
+      "category": "效果承诺",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "精准命中",
+      "category": "效果承诺",
+      "risk": "广告法24条 虚假宣传",
+      "alternative": "「只描述教学过程，不承诺结果」",
+      "match": "substring"
+    },
+    {
+      "term": "提升排名",
+      "category": "效果承诺",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "全班前几",
+      "category": "效果承诺",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "年级排名",
+      "category": "效果承诺",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "命题人",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "命题老师授课",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "命题专家联手",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "阅卷组",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "阅卷组成员",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "阅卷人",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "出题人",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "考官参与",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "内部命题",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "内部消息",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "内部渠道",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "内部数据",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "内部名额",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "内部资料",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "真题泄露",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "无合规用法（违法）",
+      "match": "substring"
+    },
+    {
+      "term": "泄题",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "无合规用法（违法）",
+      "match": "substring"
+    },
+    {
+      "term": "精准押题",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "押题准",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "押中",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "押题命中率",
+      "category": "命题关联",
+      "risk": "广告法24条 虚假宣传",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "考题命中率",
+      "category": "命题关联",
+      "risk": "广告法24条 虚假宣传",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "圈定考试范围",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "考情预测",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "必考点",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "官方指定",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "官方指定合作办学",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "教育部指定",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "XX机构命题组",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "降分录取",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "与考试机构合作",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "上榜率",
+      "category": "命题关联",
+      "risk": "志愿填报广告违规",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "录取率",
+      "category": "命题关联",
+      "risk": "志愿填报广告违规",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring",
+      "also_in_categories": [
+        "升学应试"
+      ]
+    },
+    {
+      "term": "内部信息",
+      "category": "命题关联",
+      "risk": "志愿填报广告违规",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "确保录取",
+      "category": "命题关联",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "考试原题",
+      "category": "命题关联",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「不暗示与考试机构关联，改为公开知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "名师推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "状元之选",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "高分学员同款",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "满分学员",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "满分学员同款",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "上岸案例",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "上岸推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "喜报",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "红榜",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "录取榜单",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "上榜名单",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "晒学员成绩",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "XX学员进步XX分",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "XX学员进步很大",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "XX考入北大",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "XX考入清华",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "和XX老师学习提升XX分",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "恭喜XX再创佳绩",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "学员口碑",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "好评如潮",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "专家推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "名校背书",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "受益者代言",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "状元学员",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "教育机构推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "科研单位推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "学术机构证明",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "行业协会推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "专业人士推荐",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "北大清华学霸授课",
+      "category": "背书代言",
+      "risk": "广告法24条 推荐证明",
+      "alternative": "「真实、可验证、获授权的反馈」",
+      "match": "substring"
+    },
+    {
+      "term": "第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "中国第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "全网第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "全国第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "全球第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "销量第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「销量表现良好（需真实依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "排名第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「排名靠前（需真实依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "第一品牌",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「专业品牌」",
+      "match": "substring"
+    },
+    {
+      "term": "行业第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "行业第一人",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「资深从业者」",
+      "match": "substring"
+    },
+    {
+      "term": "NO.1",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "TOP.1",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "唯一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「有特色」",
+      "match": "substring"
+    },
+    {
+      "term": "独一无二",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「少有」",
+      "match": "substring"
+    },
+    {
+      "term": "仅此一次",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring",
+      "also_in_categories": [
+        "时限模糊"
+      ]
+    },
+    {
+      "term": "仅此一款",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「特色款」",
+      "match": "substring"
+    },
+    {
+      "term": "绝无仅有",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「少有」",
+      "match": "substring"
+    },
+    {
+      "term": "一流",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「精优」",
+      "match": "substring"
+    },
+    {
+      "term": "宇宙第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「深耕该领域多年」",
+      "match": "substring"
+    },
+    {
+      "term": "全网销量第一",
+      "category": "绝对化-一系",
+      "risk": "广告法9条",
+      "alternative": "「销量表现良好（需真实依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "最佳",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「广受好评」",
+      "match": "substring"
+    },
+    {
+      "term": "最具",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「较具」",
+      "match": "substring"
+    },
+    {
+      "term": "最爱",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「受欢迎」",
+      "match": "substring"
+    },
+    {
+      "term": "最赚",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "最优",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「优异」",
+      "match": "substring"
+    },
+    {
+      "term": "最优秀",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「优秀」",
+      "match": "substring"
+    },
+    {
+      "term": "最好",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「良好」",
+      "match": "substring"
+    },
+    {
+      "term": "最大",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「较大」",
+      "match": "substring"
+    },
+    {
+      "term": "最大程度",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「尽力」",
+      "match": "substring"
+    },
+    {
+      "term": "最高",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「高品质」",
+      "match": "substring"
+    },
+    {
+      "term": "最高级",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「高品质」",
+      "match": "substring"
+    },
+    {
+      "term": "最高档",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「高品质」",
+      "match": "substring"
+    },
+    {
+      "term": "最奢侈",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「高端」",
+      "match": "substring"
+    },
+    {
+      "term": "最低",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「价格友好」",
+      "match": "substring"
+    },
+    {
+      "term": "最低级",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「基础款」",
+      "match": "substring"
+    },
+    {
+      "term": "最低价",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「价格友好」",
+      "match": "substring"
+    },
+    {
+      "term": "最便宜",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「价格友好」",
+      "match": "substring"
+    },
+    {
+      "term": "最流行",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「流行」",
+      "match": "substring"
+    },
+    {
+      "term": "最受欢迎",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「广受好评」",
+      "match": "substring"
+    },
+    {
+      "term": "最受学生喜欢",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「广受好评」",
+      "match": "substring"
+    },
+    {
+      "term": "最时尚",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「时尚」",
+      "match": "substring"
+    },
+    {
+      "term": "最舒适",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「舒适」",
+      "match": "substring"
+    },
+    {
+      "term": "最先",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「率先（需有依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "最先进",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「较先进」",
+      "match": "substring"
+    },
+    {
+      "term": "最先进科学",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「科学的方法」",
+      "match": "substring"
+    },
+    {
+      "term": "最先进加工工艺",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「规范工艺」",
+      "match": "substring"
+    },
+    {
+      "term": "最先享受",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「优先体验」",
+      "match": "substring"
+    },
+    {
+      "term": "最后",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「本批活动（写明截止时间）」",
+      "match": "substring"
+    },
+    {
+      "term": "最后一波",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「本批活动（写明截止时间）」",
+      "match": "substring",
+      "also_in_categories": [
+        "时限模糊"
+      ]
+    },
+    {
+      "term": "最新",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「新版」",
+      "match": "substring"
+    },
+    {
+      "term": "最新科技",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「近期更新的技术」",
+      "match": "substring"
+    },
+    {
+      "term": "最新科学",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「科学的方法」",
+      "match": "substring"
+    },
+    {
+      "term": "最新技术",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「近期更新的技术」",
+      "match": "substring"
+    },
+    {
+      "term": "最强",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「较强」",
+      "match": "substring"
+    },
+    {
+      "term": "最全",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「内容较全」",
+      "match": "substring"
+    },
+    {
+      "term": "最专业",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「专业」",
+      "match": "substring"
+    },
+    {
+      "term": "最安全",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「安全（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "最权威",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「专业」",
+      "match": "substring"
+    },
+    {
+      "term": "最有效",
+      "category": "绝对化-最系",
+      "risk": "广告法9条",
+      "alternative": "「有效（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "国家级",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「符合相关标准（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "国家级产品",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「符合相关标准（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "全球级",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「面向全球市场（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "宇宙级",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "世界级",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「国际视野（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "顶级",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「高品质」",
+      "match": "substring"
+    },
+    {
+      "term": "顶尖",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「高水平」",
+      "match": "substring"
+    },
+    {
+      "term": "尖端",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「高端」",
+      "match": "substring"
+    },
+    {
+      "term": "顶级工艺",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「精细工艺」",
+      "match": "substring"
+    },
+    {
+      "term": "顶级享受",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「优质体验」",
+      "match": "substring"
+    },
+    {
+      "term": "极品",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「优质」",
+      "match": "substring"
+    },
+    {
+      "term": "极佳",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「优质」",
+      "match": "substring"
+    },
+    {
+      "term": "绝佳",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「优质」",
+      "match": "substring"
+    },
+    {
+      "term": "终极",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「最终版（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "极致",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「精心打磨」",
+      "match": "substring"
+    },
+    {
+      "term": "天花板",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「高水平」",
+      "match": "substring"
+    },
+    {
+      "term": "王牌",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「核心课程」",
+      "match": "substring"
+    },
+    {
+      "term": "金牌",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「核心讲师」",
+      "match": "substring"
+    },
+    {
+      "term": "名牌",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「知名（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "大咖",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「资深讲师」",
+      "match": "substring"
+    },
+    {
+      "term": "翘楚",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「资深从业者」",
+      "match": "substring"
+    },
+    {
+      "term": "泰斗",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「资深从业者」",
+      "match": "substring"
+    },
+    {
+      "term": "至尊",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「高端」",
+      "match": "substring"
+    },
+    {
+      "term": "巅峰",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「高水平」",
+      "match": "substring"
+    },
+    {
+      "term": "之王",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「代表性产品」",
+      "match": "substring"
+    },
+    {
+      "term": "王者",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「代表性产品」",
+      "match": "substring"
+    },
+    {
+      "term": "冠军",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「表现突出（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "销量冠军",
+      "category": "绝对化-级极系",
+      "risk": "广告法9条",
+      "alternative": "「销量表现良好（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "首个",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「新推出」",
+      "match": "substring"
+    },
+    {
+      "term": "首选",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「优选」",
+      "match": "substring"
+    },
+    {
+      "term": "独家",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「自主开发」",
+      "match": "substring"
+    },
+    {
+      "term": "独家配方",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「自主研发」",
+      "match": "substring"
+    },
+    {
+      "term": "首发",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「新上线」",
+      "match": "substring"
+    },
+    {
+      "term": "全网首发",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「新上线」",
+      "match": "substring"
+    },
+    {
+      "term": "全国首发",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「新上线」",
+      "match": "substring"
+    },
+    {
+      "term": "全球首发",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「新上线」",
+      "match": "substring"
+    },
+    {
+      "term": "首次",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「首次（需真实）」",
+      "match": "substring"
+    },
+    {
+      "term": "首款",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「新上线」",
+      "match": "substring"
+    },
+    {
+      "term": "首家",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「特色机构」",
+      "match": "substring"
+    },
+    {
+      "term": "全国首家",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「特色机构」",
+      "match": "substring"
+    },
+    {
+      "term": "首创",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「多年教学实践」",
+      "match": "substring"
+    },
+    {
+      "term": "开创者",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「多年教学实践」",
+      "match": "substring"
+    },
+    {
+      "term": "填补国内空白",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "无合规用法（无法验证）",
+      "match": "substring"
+    },
+    {
+      "term": "国家免检",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「如实标注资质」",
+      "match": "substring"
+    },
+    {
+      "term": "中国驰名商标",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「如实标注商标信息」",
+      "match": "substring"
+    },
+    {
+      "term": "驰名商标",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「如实标注商标信息」",
+      "match": "substring"
+    },
+    {
+      "term": "国际品质",
+      "category": "绝对化-首家国系",
+      "risk": "广告法9条",
+      "alternative": "「品质标准（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "大牌",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「知名（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "领袖品牌",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「专业品牌」",
+      "match": "substring"
+    },
+    {
+      "term": "世界领先",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「持续进步」",
+      "match": "substring"
+    },
+    {
+      "term": "遥遥领先",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「表现突出」",
+      "match": "substring"
+    },
+    {
+      "term": "领先",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「表现突出」",
+      "match": "substring"
+    },
+    {
+      "term": "领导者",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「团队负责人」",
+      "match": "substring"
+    },
+    {
+      "term": "领导品牌",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「专业品牌」",
+      "match": "substring"
+    },
+    {
+      "term": "缔造者",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「创办人」",
+      "match": "substring"
+    },
+    {
+      "term": "创领品牌",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「专业品牌」",
+      "match": "substring"
+    },
+    {
+      "term": "领先上市",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「已上市」",
+      "match": "substring"
+    },
+    {
+      "term": "巨星",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「知名教师（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "著名",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「知名（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "掌门人",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「负责人」",
+      "match": "substring"
+    },
+    {
+      "term": "奢侈",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「高端」",
+      "match": "substring"
+    },
+    {
+      "term": "资深",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「多年经验（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "领袖",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「团队带头人」",
+      "match": "substring"
+    },
+    {
+      "term": "全国X大品牌之一",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「品牌介绍（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "全网最低",
+      "category": "绝对化-品牌系",
+      "risk": "广告法9条",
+      "alternative": "「价格友好」",
+      "match": "substring"
+    },
+    {
+      "term": "权威",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「专业」",
+      "match": "substring"
+    },
+    {
+      "term": "官方认证",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「展示真实证书编号与颁发机构」",
+      "match": "substring"
+    },
+    {
+      "term": "国家认证",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「展示真实证书编号与颁发机构」",
+      "match": "substring"
+    },
+    {
+      "term": "政府认证",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「展示真实证书编号与颁发机构」",
+      "match": "substring"
+    },
+    {
+      "term": "免检产品",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「符合国家相关标准」",
+      "match": "substring"
+    },
+    {
+      "term": "质量免检",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「符合国家相关标准」",
+      "match": "substring"
+    },
+    {
+      "term": "无需国家质量检测",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「符合国家相关标准」",
+      "match": "substring"
+    },
+    {
+      "term": "免抽检",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「符合国家相关标准」",
+      "match": "substring"
+    },
+    {
+      "term": "老字号",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "「创立于XXXX年」",
+      "match": "substring"
+    },
+    {
+      "term": "特供",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "专供",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "国家XX机关推荐",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "国家XX领导人推荐",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "使用人民币图样",
+      "category": "权威认证",
+      "risk": "广告法9条",
+      "alternative": "无合规用法（需央行批准）",
+      "match": "substring"
+    },
+    {
+      "term": "三甲医院推荐",
+      "category": "权威认证",
+      "risk": "广告法9条 虚假背书",
+      "alternative": "「仅展示真实获得的荣誉及凭证」",
+      "match": "substring"
+    },
+    {
+      "term": "诺贝尔奖",
+      "category": "权威认证",
+      "risk": "广告法9条 虚假背书",
+      "alternative": "「仅展示真实获得的荣誉及凭证」",
+      "match": "substring"
+    },
+    {
+      "term": "非遗",
+      "category": "权威认证",
+      "risk": "无资质虚假背书",
+      "alternative": "「仅在有资质时使用」",
+      "match": "substring"
+    },
+    {
+      "term": "专柜验货",
+      "category": "权威认证",
+      "risk": "无履约能力",
+      "alternative": "「如实描述售后政策」",
+      "match": "substring"
+    },
+    {
+      "term": "假一赔十",
+      "category": "权威认证",
+      "risk": "无履约能力",
+      "alternative": "「如实描述售后政策」",
+      "match": "substring"
+    },
+    {
+      "term": "官方授权",
+      "category": "权威认证",
+      "risk": "需真实凭证",
+      "alternative": "「展示真实授权文件」",
+      "match": "substring"
+    },
+    {
+      "term": "官方合作",
+      "category": "权威认证",
+      "risk": "需真实凭证",
+      "alternative": "「展示真实授权文件」",
+      "match": "substring"
+    },
+    {
+      "term": "史无前例",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「特色亮点介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "前无古人",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「特色亮点介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "永久",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「长期（如实写明期限）」",
+      "match": "substring"
+    },
+    {
+      "term": "万能",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「多种功能（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "祖传",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「传统方法（不夸大）」",
+      "match": "substring"
+    },
+    {
+      "term": "特效",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「有效成分（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "无敌",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「内容详实」",
+      "match": "substring"
+    },
+    {
+      "term": "纯天然",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「成分如实标注」",
+      "match": "substring"
+    },
+    {
+      "term": "1",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「绝大多数（需真实依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "百分百",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「绝大多数（需真实依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "高档",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「如实描述品质」",
+      "match": "substring"
+    },
+    {
+      "term": "正品",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「如实描述来源」",
+      "match": "substring"
+    },
+    {
+      "term": "超赚",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "精准",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「准确（描述具体功能）」",
+      "match": "substring"
+    },
+    {
+      "term": "绝对",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「不打包票」",
+      "match": "substring"
+    },
+    {
+      "term": "彻底",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「有效改善」",
+      "match": "substring"
+    },
+    {
+      "term": "彻底根治",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「有效改善」",
+      "match": "substring"
+    },
+    {
+      "term": "全面覆盖",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「覆盖主要内容（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "零失误",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「降低差错」",
+      "match": "substring"
+    },
+    {
+      "term": "零风险",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「降低风险（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "完美",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「完善」",
+      "match": "substring"
+    },
+    {
+      "term": "极致体验",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「优质体验」",
+      "match": "substring"
+    },
+    {
+      "term": "全网最全",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「内容较全」",
+      "match": "substring"
+    },
+    {
+      "term": "史上最强",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "「内容详实」",
+      "match": "substring"
+    },
+    {
+      "term": "惊现",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "删除，正常陈述",
+      "match": "substring"
+    },
+    {
+      "term": "惊爆",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "删除，正常陈述",
+      "match": "substring"
+    },
+    {
+      "term": "竟然",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "删除，正常陈述",
+      "match": "substring"
+    },
+    {
+      "term": "胆敢",
+      "category": "虚假夸大",
+      "risk": "广告法9条",
+      "alternative": "删除，正常陈述",
+      "match": "substring"
+    },
+    {
+      "term": "提分",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「巩固知识点，提升学习效率」",
+      "match": "substring"
+    },
+    {
+      "term": "涨分",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「巩固知识点，提升学习效率」",
+      "match": "substring"
+    },
+    {
+      "term": "提高成绩",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「巩固知识点，提升学习效率」",
+      "match": "substring"
+    },
+    {
+      "term": "提升分数",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「巩固知识点，提升学习效率」",
+      "match": "substring"
+    },
+    {
+      "term": "提高不止XX分",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「巩固知识点，提升学习效率」",
+      "match": "substring"
+    },
+    {
+      "term": "高分",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「阶段性学习成果（不承诺分数）」",
+      "match": "substring"
+    },
+    {
+      "term": "满分",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「阶段性学习成果（不承诺分数）」",
+      "match": "substring"
+    },
+    {
+      "term": "抢分",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「重点知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "抢分秘籍",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「重点知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "得分点",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「重点知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "踩分点",
+      "category": "升学应试",
+      "risk": "双减 夸大效果",
+      "alternative": "「重点知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "进步X名",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "班级X名",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "年级X名",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "学校X名",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "考了X名",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习反馈沟通（不含排名承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "掐尖",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "尖子生",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习表现好的学员」",
+      "match": "substring"
+    },
+    {
+      "term": "状元",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习榜样分享（不含背书）」",
+      "match": "substring"
+    },
+    {
+      "term": "学霸",
+      "category": "升学应试",
+      "risk": "双减 排名导向",
+      "alternative": "「学习榜样分享（不含背书）」",
+      "match": "substring"
+    },
+    {
+      "term": "学渣",
+      "category": "升学应试",
+      "risk": "制造焦虑",
+      "alternative": "「基础薄弱的学员」",
+      "match": "substring"
+    },
+    {
+      "term": "升学率",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「不宣传升学数据」",
+      "match": "substring"
+    },
+    {
+      "term": "幼升小",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「不作为培训卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "小升初",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「不作为培训卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "初升高",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「不作为培训卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "X年级升X年级",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「不作为培训卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "目标名校",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「按实际情况制定学习计划」",
+      "match": "substring"
+    },
+    {
+      "term": "目标一本",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「按实际情况制定学习计划」",
+      "match": "substring"
+    },
+    {
+      "term": "分班考",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「入学水平了解（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "应试",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「学习方法与知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "应考",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「学习方法与知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "紧跟考情",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「学习方法与知识梳理」",
+      "match": "substring"
+    },
+    {
+      "term": "真题",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「练习题资料（注明来源与授权）」",
+      "match": "substring"
+    },
+    {
+      "term": "历年真题",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「练习题资料（注明来源与授权）」",
+      "match": "substring"
+    },
+    {
+      "term": "中高考冲刺",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「考前复习计划与方法指导」",
+      "match": "substring"
+    },
+    {
+      "term": "冲刺",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「考前复习计划与方法指导」",
+      "match": "substring"
+    },
+    {
+      "term": "模考",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「阶段性测验（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "文化课",
+      "category": "升学应试",
+      "risk": "双减 学科类",
+      "alternative": "学科类禁售；如实描述非学科属性时不可使用该词",
+      "match": "substring"
+    },
+    {
+      "term": "考纲",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「依据公开课程标准」",
+      "match": "substring"
+    },
+    {
+      "term": "超纲",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「依据公开课程标准」",
+      "match": "substring"
+    },
+    {
+      "term": "考点精讲",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「重点内容讲解」",
+      "match": "substring"
+    },
+    {
+      "term": "一轮复习",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「分阶段复习计划」",
+      "match": "substring"
+    },
+    {
+      "term": "二轮复习",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「分阶段复习计划」",
+      "match": "substring"
+    },
+    {
+      "term": "三轮复习",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「分阶段复习计划」",
+      "match": "substring"
+    },
+    {
+      "term": "查漏补缺提分",
+      "category": "升学应试",
+      "risk": "双减 升学导向",
+      "alternative": "「查漏补缺（不含提分承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "高考",
+      "category": "升学应试",
+      "risk": "涉考营销需资质",
+      "alternative": "「涉考服务需资质，不渲染紧张」",
+      "match": "substring"
+    },
+    {
+      "term": "中考",
+      "category": "升学应试",
+      "risk": "涉考营销需资质",
+      "alternative": "「涉考服务需资质，不渲染紧张」",
+      "match": "substring"
+    },
+    {
+      "term": "超前校内",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「与校内进度一致的同步学习」",
+      "match": "substring"
+    },
+    {
+      "term": "快于校内",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「与校内进度一致的同步学习」",
+      "match": "substring"
+    },
+    {
+      "term": "领跑新学期",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「新学期学习规划」",
+      "match": "substring"
+    },
+    {
+      "term": "新学期抢先一步",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「新学期学习规划」",
+      "match": "substring"
+    },
+    {
+      "term": "课本学不到",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "老师不教",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "提前学",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「与校内进度同步」",
+      "match": "substring"
+    },
+    {
+      "term": "新课预习",
+      "category": "超前教学",
+      "risk": "双减 隐形变异",
+      "alternative": "「新学期学习规划」",
+      "match": "substring"
+    },
+    {
+      "term": "抢跑",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「与校内进度同步」",
+      "match": "substring"
+    },
+    {
+      "term": "提前授课",
+      "category": "超前教学",
+      "risk": "双减 超前教学",
+      "alternative": "「与校内进度同步」",
+      "match": "substring"
+    },
+    {
+      "term": "寒暑假学科班",
+      "category": "超前教学",
+      "risk": "双减 违规时段",
+      "alternative": "「非学科兴趣活动」",
+      "match": "substring"
+    },
+    {
+      "term": "周末学科班",
+      "category": "超前教学",
+      "risk": "双减 违规时段",
+      "alternative": "「非学科兴趣活动」",
+      "match": "substring"
+    },
+    {
+      "term": "一对一",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「面向未成年人学科禁用；可描述答疑服务」",
+      "match": "substring"
+    },
+    {
+      "term": "一对多",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「面向未成年人学科禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "住家教师",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "无合规用法（隐形变异学科培训），必须停止该业务",
+      "match": "substring"
+    },
+    {
+      "term": "高端家教",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "高端家政",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "仅真实家政服务（不含教学）可经营",
+      "match": "substring"
+    },
+    {
+      "term": "家政服务",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「仅真实家政服务，不含教学」",
+      "match": "substring"
+    },
+    {
+      "term": "众筹私教",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "小饭桌",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「仅就餐看护，不含教学」",
+      "match": "substring"
+    },
+    {
+      "term": "托管小饭桌",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「仅就餐看护，不含教学」",
+      "match": "substring"
+    },
+    {
+      "term": "作业辅导",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「仅看护，不含学科辅导」",
+      "match": "substring"
+    },
+    {
+      "term": "习题讲评",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「面向未成年人禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "刷题",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「练习方法分享（不涉经营性培训）」",
+      "match": "substring"
+    },
+    {
+      "term": "自习提升",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「仅提供自习空间」",
+      "match": "substring"
+    },
+    {
+      "term": "一对一答疑",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「面向未成年人学科禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "有偿辅导作业",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "冬令营",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「非学科营类活动」",
+      "match": "substring"
+    },
+    {
+      "term": "夏令营",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「非学科营类活动」",
+      "match": "substring"
+    },
+    {
+      "term": "研学旅行",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「合规研学需资质」",
+      "match": "substring"
+    },
+    {
+      "term": "研学",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「合规研学需资质」",
+      "match": "substring"
+    },
+    {
+      "term": "AI自习室",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「仅提供自习空间」",
+      "match": "substring"
+    },
+    {
+      "term": "幼小衔接",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「能力准备科普（非学科培训）」",
+      "match": "substring"
+    },
+    {
+      "term": "思维训练",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「面向未成年人易判定学科，慎用」",
+      "match": "substring"
+    },
+    {
+      "term": "数学思维",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「面向未成年人禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "全脑开发",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "删除（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "国学",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「文化兴趣活动（不涉语文教学）」",
+      "match": "substring"
+    },
+    {
+      "term": "素养提升",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「如实标注非学科属性」",
+      "match": "substring"
+    },
+    {
+      "term": "学习力培养",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「学习方法兴趣培养」",
+      "match": "substring"
+    },
+    {
+      "term": "生涯规划",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「不涉升学承诺」",
+      "match": "substring"
+    },
+    {
+      "term": "学业设计",
+      "category": "隐形变异",
+      "risk": "双减 隐形变异学科培训",
+      "alternative": "「不涉升学承诺」",
+      "match": "substring"
+    },
+    {
+      "term": "竞赛",
+      "category": "隐形变异",
+      "risk": "双减 违规竞赛",
+      "alternative": "「仅限白名单内合规竞赛」",
+      "match": "substring"
+    },
+    {
+      "term": "奥赛",
+      "category": "隐形变异",
+      "risk": "双减 违规竞赛",
+      "alternative": "「面向未成年人禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "奥数",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「面向未成年人禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "数学竞赛",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「面向未成年人禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "建模",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「面向未成年人禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "拼音",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "拼读",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "启蒙识字",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "启蒙外语",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "识字",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "写字",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "看图写字",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "阅读写作",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "阅读理解",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "作文",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "外语单词速记",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "外语听力",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "语法填空",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "高频考点",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "地方卷讲解",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "全国卷讲解",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "加减乘除教学",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "少儿英语",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "儿童英语",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "小学生数学",
+      "category": "隐形变异",
+      "risk": "学科类禁售",
+      "alternative": "「停止以该名义开展学科培训」",
+      "match": "substring"
+    },
+    {
+      "term": "输在起跑线",
+      "category": "制造焦虑",
+      "risk": "误导教育观",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "让孩子赢在起跑线",
+      "category": "制造焦虑",
+      "risk": "误导教育观",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "弯道超车",
+      "category": "制造焦虑",
+      "risk": "渲染焦虑",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "分水岭",
+      "category": "制造焦虑",
+      "risk": "渲染焦虑",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "逆袭",
+      "category": "制造焦虑",
+      "risk": "渲染焦虑",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "再不努力就要落后",
+      "category": "制造焦虑",
+      "risk": "渲染焦虑",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "不提前学习就会被其他同学甩在后面",
+      "category": "制造焦虑",
+      "risk": "渲染焦虑",
+      "alternative": "「改为：为孩子多一种选择/培养兴趣/科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "政策大变",
+      "category": "制造焦虑",
+      "risk": "编造政策",
+      "alternative": "「转述官方政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "新政",
+      "category": "制造焦虑",
+      "risk": "编造政策",
+      "alternative": "「转述官方政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "考试难度飙升",
+      "category": "制造焦虑",
+      "risk": "烘托紧张",
+      "alternative": "「不烘托紧张氛围」",
+      "match": "substring"
+    },
+    {
+      "term": "难度飙升",
+      "category": "制造焦虑",
+      "risk": "烘托紧张",
+      "alternative": "「不烘托紧张氛围」",
+      "match": "substring"
+    },
+    {
+      "term": "新政大变",
+      "category": "制造焦虑",
+      "risk": "烘托紧张",
+      "alternative": "「不烘托紧张氛围」",
+      "match": "substring"
+    },
+    {
+      "term": "学制延长",
+      "category": "制造焦虑",
+      "risk": "杜撰政策",
+      "alternative": "「转述官方政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "考纲变化",
+      "category": "制造焦虑",
+      "risk": "杜撰政策",
+      "alternative": "「转述官方政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "中考改革",
+      "category": "制造焦虑",
+      "risk": "杜撰政策",
+      "alternative": "「转述官方政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "招生计划不实",
+      "category": "制造焦虑",
+      "risk": "扰乱教育秩序",
+      "alternative": "「如实转述官方信息」",
+      "match": "substring"
+    },
+    {
+      "term": "满班预警",
+      "category": "制造焦虑",
+      "risk": "贩卖焦虑",
+      "alternative": "「如实描述报名情况」",
+      "match": "substring"
+    },
+    {
+      "term": "再不报满班",
+      "category": "制造焦虑",
+      "risk": "贩卖焦虑",
+      "alternative": "「如实描述报名情况」",
+      "match": "substring"
+    },
+    {
+      "term": "最后3个名额",
+      "category": "制造焦虑",
+      "risk": "虚假稀缺",
+      "alternative": "「名额有限（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "仅限今天",
+      "category": "制造焦虑",
+      "risk": "虚假稀缺",
+      "alternative": "「写明具体截止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "优惠券即将失效",
+      "category": "制造焦虑",
+      "risk": "虚假稀缺",
+      "alternative": "「写明使用截止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "名额即将失效",
+      "category": "制造焦虑",
+      "risk": "虚假稀缺",
+      "alternative": "「如实描述报名情况」",
+      "match": "substring"
+    },
+    {
+      "term": "再不来就没了",
+      "category": "制造焦虑",
+      "risk": "虚假稀缺",
+      "alternative": "「如实描述活动情况」",
+      "match": "substring"
+    },
+    {
+      "term": "秒杀",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「限时优惠（明示时限）」",
+      "match": "substring"
+    },
+    {
+      "term": "抢爆",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「热卖中（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "再不抢就没了",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「如实描述活动情况」",
+      "match": "substring"
+    },
+    {
+      "term": "不会再便宜了",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「如实描述价格政策」",
+      "match": "substring"
+    },
+    {
+      "term": "错过就没机会了",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「写明活动截止时间」",
+      "match": "substring"
+    },
+    {
+      "term": "万人疯抢",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「热卖中（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "全民疯抢",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「热卖中（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "抢疯了",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「热卖中（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "手慢无",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「如实描述库存」",
+      "match": "substring"
+    },
+    {
+      "term": "抢购",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「正常购买引导」",
+      "match": "substring"
+    },
+    {
+      "term": "热销",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「热卖中（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "爆款",
+      "category": "稀缺诱导",
+      "risk": "刺激抢购",
+      "alternative": "「受欢迎商品（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "全民免单",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "点击领奖",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "恭喜获奖",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "点击有惊喜",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "点击获取",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "点击试穿",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "点击翻转",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "领取奖品",
+      "category": "稀缺诱导",
+      "risk": "欺诈诱导",
+      "alternative": "「真实活动规则完整公示」",
+      "match": "substring"
+    },
+    {
+      "term": "免费领",
+      "category": "稀缺诱导",
+      "risk": "需真实可兑现",
+      "alternative": "「免费领取需真实可兑现并写明条件」",
+      "match": "substring"
+    },
+    {
+      "term": "0元学",
+      "category": "稀缺诱导",
+      "risk": "需真实并标广告",
+      "alternative": "「免费体验课（如实+标广告）」",
+      "match": "substring"
+    },
+    {
+      "term": "随时结束",
+      "category": "时限模糊",
+      "risk": "时限表述违规",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "随时涨价",
+      "category": "时限模糊",
+      "risk": "时限表述违规",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "马上降价",
+      "category": "时限模糊",
+      "risk": "时限表述违规",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "倒计时",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明具体截止时间」",
+      "match": "substring"
+    },
+    {
+      "term": "趁现在",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明活动时间」",
+      "match": "substring"
+    },
+    {
+      "term": "今日",
+      "category": "时限模糊",
+      "risk": "团购需标明活动日期",
+      "alternative": "「写明具体日期」",
+      "match": "substring"
+    },
+    {
+      "term": "限时",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "闪购",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "周年庆",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明活动时间」",
+      "match": "substring"
+    },
+    {
+      "term": "特惠趴",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明活动时间」",
+      "match": "substring"
+    },
+    {
+      "term": "几天几夜",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明具体起止日期」",
+      "match": "substring"
+    },
+    {
+      "term": "周末特惠",
+      "category": "时限模糊",
+      "risk": "需明确时限",
+      "alternative": "「写明活动时间」",
+      "match": "substring"
+    },
+    {
+      "term": "原价",
+      "category": "价格促销",
+      "risk": "需真实交易依据",
+      "alternative": "「日常售价（需真实成交依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "现价",
+      "category": "价格促销",
+      "risk": "需真实依据",
+      "alternative": "「活动价（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "指导价",
+      "category": "价格促销",
+      "risk": "需真实依据",
+      "alternative": "「定价（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "虚构原价",
+      "category": "价格促销",
+      "risk": "价格违法",
+      "alternative": "「日常售价与活动价如实标注，写明期限与明细」",
+      "match": "substring"
+    },
+    {
+      "term": "虚假折扣",
+      "category": "价格促销",
+      "risk": "价格违法",
+      "alternative": "「日常售价与活动价如实标注，写明期限与明细」",
+      "match": "substring"
+    },
+    {
+      "term": "限时优惠",
+      "category": "价格促销",
+      "risk": "需明示时限条件",
+      "alternative": "「日常售价与活动价如实标注，写明期限与明细」",
+      "match": "substring"
+    },
+    {
+      "term": "分期支付",
+      "category": "价格促销",
+      "risk": "收费合规",
+      "alternative": "「如实说明付款方式（不诱导借贷）」",
+      "match": "substring"
+    },
+    {
+      "term": "贷款",
+      "category": "价格促销",
+      "risk": "收费合规",
+      "alternative": "「如实说明付款方式（不诱导借贷）」",
+      "match": "substring"
+    },
+    {
+      "term": "培训贷",
+      "category": "价格促销",
+      "risk": "违法",
+      "alternative": "无合规用法（违规金融行为）",
+      "match": "substring"
+    },
+    {
+      "term": "免费全套课程",
+      "category": "价格促销",
+      "risk": "虚假福利",
+      "alternative": "「免费内容如实标注范围」",
+      "match": "substring"
+    },
+    {
+      "term": "全额退费",
+      "category": "价格促销",
+      "risk": "虚假承诺",
+      "alternative": "「按平台官方售后流程处理」",
+      "match": "substring"
+    },
+    {
+      "term": "概不退费",
+      "category": "价格促销",
+      "risk": "不公平条款",
+      "alternative": "「按示范合同约定退费规则」",
+      "match": "substring"
+    },
+    {
+      "term": "买一送一",
+      "category": "价格促销",
+      "risk": "诱导超期超额缴费",
+      "alternative": "「赠品明细+不超3个月/60课时/5000元」",
+      "match": "substring"
+    },
+    {
+      "term": "年卡优惠",
+      "category": "价格促销",
+      "risk": "诱导超期超额缴费",
+      "alternative": "「不超3个月/60课时且不超5000元」",
+      "match": "substring"
+    },
+    {
+      "term": "充值赠送",
+      "category": "价格促销",
+      "risk": "诱导超期超额缴费",
+      "alternative": "「不超3个月/60课时且不超5000元」",
+      "match": "substring"
+    },
+    {
+      "term": "次卡",
+      "category": "价格促销",
+      "risk": "变相超期收费",
+      "alternative": "「不超3个月/60课时且不超5000元」",
+      "match": "substring"
+    },
+    {
+      "term": "充值卡",
+      "category": "价格促销",
+      "risk": "变相超期收费",
+      "alternative": "「不超3个月/60课时且不超5000元」",
+      "match": "substring"
+    },
+    {
+      "term": "1元诊断",
+      "category": "价格促销",
+      "risk": "需显著标明广告",
+      "alternative": "「真实低价活动并显著标明广告」",
+      "match": "substring"
+    },
+    {
+      "term": "9.9元体验课",
+      "category": "价格促销",
+      "risk": "需显著标明广告",
+      "alternative": "「真实低价活动并显著标明广告」",
+      "match": "substring"
+    },
+    {
+      "term": "低价引流",
+      "category": "价格促销",
+      "risk": "需真实并标广告",
+      "alternative": "「真实低价活动并显著标明广告」",
+      "match": "substring"
+    },
+    {
+      "term": "优惠即将截止",
+      "category": "价格促销",
+      "risk": "需明示时限",
+      "alternative": "「写明具体截止时间」",
+      "match": "substring"
+    },
+    {
+      "term": "一次性收取超3个月费用",
+      "category": "价格促销",
+      "risk": "收费红线",
+      "alternative": "「整改为合规收费」",
+      "match": "substring"
+    },
+    {
+      "term": "一次性收取超60课时",
+      "category": "价格促销",
+      "risk": "收费红线",
+      "alternative": "「整改为合规收费」",
+      "match": "substring"
+    },
+    {
+      "term": "超5000元收费",
+      "category": "价格促销",
+      "risk": "收费红线",
+      "alternative": "「整改为合规收费」",
+      "match": "substring"
+    },
+    {
+      "term": "预付费转入私人账户",
+      "category": "价格促销",
+      "risk": "资金监管违规",
+      "alternative": "「资金入监管账户」",
+      "match": "substring"
+    },
+    {
+      "term": "不明码标价",
+      "category": "价格促销",
+      "risk": "价格违法",
+      "alternative": "「明码标价」",
+      "match": "substring"
+    },
+    {
+      "term": "恶意涨价",
+      "category": "价格促销",
+      "risk": "价格违法",
+      "alternative": "「价格调整需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "一线",
+      "category": "师资实力",
+      "risk": "虚构师资",
+      "alternative": "「有教学经验（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "一线名师",
+      "category": "师资实力",
+      "risk": "虚构师资",
+      "alternative": "「教师真实资质（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "名师",
+      "category": "师资实力",
+      "risk": "需资质可证",
+      "alternative": "「教师真实资质（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "名校教师",
+      "category": "师资实力",
+      "risk": "虚构师资",
+      "alternative": "「教师真实学历（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "知名院校",
+      "category": "师资实力",
+      "risk": "借名校背书",
+      "alternative": "「如实介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "名校毕业",
+      "category": "师资实力",
+      "risk": "需可证明",
+      "alternative": "「教师真实学历（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "教龄XX年",
+      "category": "师资实力",
+      "risk": "需可证明",
+      "alternative": "「如实写明可查证教龄」",
+      "match": "substring"
+    },
+    {
+      "term": "985毕业",
+      "category": "师资实力",
+      "risk": "需可证明",
+      "alternative": "「教师真实学历（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "211毕业",
+      "category": "师资实力",
+      "risk": "需可证明",
+      "alternative": "「教师真实学历（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "海归名师",
+      "category": "师资实力",
+      "risk": "需可证明",
+      "alternative": "「教师真实学历（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "金牌讲师",
+      "category": "师资实力",
+      "risk": "夸大师资",
+      "alternative": "「主讲教师介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "金牌教师",
+      "category": "师资实力",
+      "risk": "夸大师资",
+      "alternative": "「主讲教师介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "王牌讲师",
+      "category": "师资实力",
+      "risk": "夸大师资",
+      "alternative": "「主讲教师介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "特级教师",
+      "category": "师资实力",
+      "risk": "需资质可证",
+      "alternative": "「仅持有真实资格时使用」",
+      "match": "substring"
+    },
+    {
+      "term": "学科带头人",
+      "category": "师资实力",
+      "risk": "需资质可证",
+      "alternative": "「仅持有真实资格时使用」",
+      "match": "substring"
+    },
+    {
+      "term": "累计教授XX学员",
+      "category": "师资实力",
+      "risk": "数据需真实可溯源",
+      "alternative": "「数据真实并标明统计口径与出处」",
+      "match": "substring"
+    },
+    {
+      "term": "累计授课XX小时",
+      "category": "师资实力",
+      "risk": "数据需真实可溯源",
+      "alternative": "「数据真实并标明统计口径与出处」",
+      "match": "substring"
+    },
+    {
+      "term": "每XX个学生就有XX个在机构学习",
+      "category": "师资实力",
+      "risk": "数据需真实可溯源",
+      "alternative": "「数据真实并标明统计口径与出处」",
+      "match": "substring"
+    },
+    {
+      "term": "编写XX教材",
+      "category": "师资实力",
+      "risk": "需有书号",
+      "alternative": "「正式出版物（有书号）」",
+      "match": "substring"
+    },
+    {
+      "term": "荣获XX奖项",
+      "category": "师资实力",
+      "risk": "需留存凭证",
+      "alternative": "「展示获奖证书原件」",
+      "match": "substring"
+    },
+    {
+      "term": "XX推荐",
+      "category": "师资实力",
+      "risk": "需授权",
+      "alternative": "「真实授权与凭证」",
+      "match": "substring"
+    },
+    {
+      "term": "夸大机构规模",
+      "category": "师资实力",
+      "risk": "虚假宣传",
+      "alternative": "「如实介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "虚构办学历史",
+      "category": "师资实力",
+      "risk": "虚假宣传",
+      "alternative": "「如实介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "全国连锁XX家",
+      "category": "师资实力",
+      "risk": "数据需真实可溯源",
+      "alternative": "「数据真实并标明出处」",
+      "match": "substring"
+    },
+    {
+      "term": "虚构通过率",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「数据真实并标明出处」",
+      "match": "substring"
+    },
+    {
+      "term": "虚构考题命中率",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "虚构资质",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「如实介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "伪造用户评价",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「真实评价体系」",
+      "match": "substring"
+    },
+    {
+      "term": "刷好评",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「真实评价体系」",
+      "match": "substring"
+    },
+    {
+      "term": "刷单",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「真实交易」",
+      "match": "substring"
+    },
+    {
+      "term": "AI伪造名师",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「AI内容须标注且不伪造人像」",
+      "match": "substring"
+    },
+    {
+      "term": "AI伪造学员",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「AI内容须标注且不伪造人像」",
+      "match": "substring"
+    },
+    {
+      "term": "数据未标出处",
+      "category": "数据引证",
+      "risk": "广告法 引证规范",
+      "alternative": "「补齐数据来源」",
+      "match": "substring"
+    },
+    {
+      "term": "调查显示",
+      "category": "数据引证",
+      "risk": "引证需真实标明出处",
+      "alternative": "「注明调查来源与出处」",
+      "match": "substring"
+    },
+    {
+      "term": "研究表明",
+      "category": "数据引证",
+      "risk": "引证需真实标明出处",
+      "alternative": "「注明研究来源与出处」",
+      "match": "substring"
+    },
+    {
+      "term": "最新研究成果",
+      "category": "数据引证",
+      "risk": "引证需真实",
+      "alternative": "「注明来源与出处」",
+      "match": "substring"
+    },
+    {
+      "term": "无效退款承诺",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「按平台官方售后流程处理」",
+      "match": "substring"
+    },
+    {
+      "term": "机构合作资质不实",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「展示真实合作凭证」",
+      "match": "substring"
+    },
+    {
+      "term": "虚构教师资质",
+      "category": "数据引证",
+      "risk": "虚假宣传",
+      "alternative": "「展示真实资质证书」",
+      "match": "substring"
+    },
+    {
+      "term": "诋毁同行",
+      "category": "数据引证",
+      "risk": "反不正当竞争",
+      "alternative": "「只说自身优势，不点名贬低」",
+      "match": "substring"
+    },
+    {
+      "term": "恶意贬低同行",
+      "category": "数据引证",
+      "risk": "反不正当竞争",
+      "alternative": "「只说自身优势，不点名贬低」",
+      "match": "substring"
+    },
+    {
+      "term": "编造对比信息",
+      "category": "数据引证",
+      "risk": "反不正当竞争",
+      "alternative": "「只说自身优势，不点名贬低」",
+      "match": "substring"
+    },
+    {
+      "term": "加微信",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "加V",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "vx",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "VX号",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "威信",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "私信发资料",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「平台内官方客服提供」",
+      "match": "substring"
+    },
+    {
+      "term": "私信我",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「平台内官方客服提供」",
+      "match": "substring"
+    },
+    {
+      "term": "扫码进群",
+      "category": "渠道导流",
+      "risk": "私域导流",
+      "alternative": "「引导至平台官方入口」",
+      "match": "substring"
+    },
+    {
+      "term": "线下单独约课",
+      "category": "渠道导流",
+      "risk": "绕开平台",
+      "alternative": "「平台内完成预约交易」",
+      "match": "substring"
+    },
+    {
+      "term": "绕过平台缴费",
+      "category": "渠道导流",
+      "risk": "绕开平台",
+      "alternative": "「平台内完成交易」",
+      "match": "substring"
+    },
+    {
+      "term": "私下报名",
+      "category": "渠道导流",
+      "risk": "绕开平台",
+      "alternative": "「平台内完成交易」",
+      "match": "substring"
+    },
+    {
+      "term": "平台外交易",
+      "category": "渠道导流",
+      "risk": "绕开平台",
+      "alternative": "「平台内完成交易」",
+      "match": "substring"
+    },
+    {
+      "term": "3-12岁",
+      "category": "渠道导流",
+      "risk": "平台年龄敏感",
+      "alternative": "「标注适用人群需符合平台类目要求」",
+      "match": "substring"
+    },
+    {
+      "term": "低龄",
+      "category": "渠道导流",
+      "risk": "平台年龄敏感",
+      "alternative": "「标注适用人群需符合平台类目要求」",
+      "match": "substring"
+    },
+    {
+      "term": "3-18岁适用",
+      "category": "渠道导流",
+      "risk": "平台禁售判定",
+      "alternative": "「标注适用人群需符合平台类目要求」",
+      "match": "substring"
+    },
+    {
+      "term": "3-6岁",
+      "category": "渠道导流",
+      "risk": "平台禁售判定",
+      "alternative": "「标注适用人群需符合平台类目要求」",
+      "match": "substring"
+    },
+    {
+      "term": "学龄前",
+      "category": "渠道导流",
+      "risk": "平台禁售判定",
+      "alternative": "「标注适用人群需符合平台类目要求」",
+      "match": "substring"
+    },
+    {
+      "term": "面向成年人",
+      "category": "渠道导流",
+      "risk": "规避禁售规则",
+      "alternative": "「确为成人内容方可标注，不得借名规避」",
+      "match": "substring"
+    },
+    {
+      "term": "面向家长",
+      "category": "渠道导流",
+      "risk": "规避禁售规则",
+      "alternative": "「确为成人内容方可标注，不得借名规避」",
+      "match": "substring"
+    },
+    {
+      "term": "XX次/节",
+      "category": "渠道导流",
+      "risk": "规避课程表述",
+      "alternative": "「如实描述商品属性」",
+      "match": "substring"
+    },
+    {
+      "term": "XX次/天",
+      "category": "渠道导流",
+      "risk": "规避课程表述",
+      "alternative": "「如实描述商品属性」",
+      "match": "substring"
+    },
+    {
+      "term": "试听内容",
+      "category": "渠道导流",
+      "risk": "规避课程表述",
+      "alternative": "「如实描述商品属性」",
+      "match": "substring"
+    },
+    {
+      "term": "真人互动",
+      "category": "渠道导流",
+      "risk": "暗示培训服务",
+      "alternative": "「如实描述服务形式」",
+      "match": "substring"
+    },
+    {
+      "term": "真人答疑",
+      "category": "渠道导流",
+      "risk": "暗示培训服务",
+      "alternative": "「如实描述服务形式」",
+      "match": "substring"
+    },
+    {
+      "term": "固定上课时间",
+      "category": "渠道导流",
+      "risk": "暗示培训服务",
+      "alternative": "「如实描述商品属性」",
+      "match": "substring"
+    },
+    {
+      "term": "教辅实物卖课",
+      "category": "渠道导流",
+      "risk": "违规载体",
+      "alternative": "「实物与课程分开合规销售」",
+      "match": "substring"
+    },
+    {
+      "term": "固定直播上课",
+      "category": "渠道导流",
+      "risk": "暗示培训服务",
+      "alternative": "「如实描述商品属性」",
+      "match": "substring"
+    },
+    {
+      "term": "加QQ",
+      "category": "渠道导流",
+      "risk": "站外引流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "QQ群",
+      "category": "渠道导流",
+      "risk": "站外引流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "公众号",
+      "category": "渠道导流",
+      "risk": "站外引流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "个人手机号",
+      "category": "渠道导流",
+      "risk": "站外引流",
+      "alternative": "「引导至平台官方购买入口」",
+      "match": "substring"
+    },
+    {
+      "term": "领秘籍",
+      "category": "渠道导流",
+      "risk": "诱导引流",
+      "alternative": "「平台内官方资料领取」",
+      "match": "substring"
+    },
+    {
+      "term": "转发给三个朋友才能购买",
+      "category": "渠道导流",
+      "risk": "诱导分享",
+      "alternative": "「正常开放购买」",
+      "match": "substring"
+    },
+    {
+      "term": "带来好运气",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "增强第六感",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "化解小人",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "增加事业运",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "招财进宝",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "提升运气",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "有助事业",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "护身",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "平衡正负能量",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "逢凶化吉",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "时来运转",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "万事亨通",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "旺人旺财",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "助吉避凶",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "转富招福",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "改运势",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "转运",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "开光",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "算命",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "占卜",
+      "category": "迷信玄学",
+      "risk": "迷信营销",
+      "alternative": "「仅描述外观与寓意，不承诺运势效果」",
+      "match": "substring"
+    },
+    {
+      "term": "装逼",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "傻逼",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "草泥马",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "撕逼",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "屌丝",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "绿茶婊",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "你妹",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "滚粗",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "妈蛋",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "逗比",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "然并卵",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "性暗示",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "擦边",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "软色情",
+      "category": "低俗不文明",
+      "risk": "平台违规",
+      "alternative": "「使用文明用语」",
+      "match": "substring"
+    },
+    {
+      "term": "回回",
+      "category": "歧视类",
+      "risk": "民族歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "高丽棒子",
+      "category": "歧视类",
+      "risk": "民族歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "老毛子",
+      "category": "歧视类",
+      "risk": "民族歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "黑鬼",
+      "category": "歧视类",
+      "risk": "种族歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "杂种",
+      "category": "歧视类",
+      "risk": "歧视用语",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "东亚病夫",
+      "category": "歧视类",
+      "risk": "歧视用语",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "蛮夷",
+      "category": "歧视类",
+      "risk": "歧视用语",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "小日本",
+      "category": "歧视类",
+      "risk": "歧视用语",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "洋鬼子",
+      "category": "歧视类",
+      "risk": "歧视用语",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "男尊女卑",
+      "category": "歧视类",
+      "risk": "性别歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "重男轻女",
+      "category": "歧视类",
+      "risk": "性别歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "大男人主义",
+      "category": "歧视类",
+      "risk": "性别歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "地域黑",
+      "category": "歧视类",
+      "risk": "地域歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "地图炮",
+      "category": "歧视类",
+      "risk": "地域歧视",
+      "alternative": "「删除，尊重多元」",
+      "match": "substring"
+    },
+    {
+      "term": "提高智商",
+      "category": "医疗功效类",
+      "risk": "教培相邻 虚假功效",
+      "alternative": "「逻辑思维兴趣培养（不承诺智力提升）」",
+      "match": "substring"
+    },
+    {
+      "term": "增强记忆力",
+      "category": "医疗功效类",
+      "risk": "教培相邻 虚假功效",
+      "alternative": "「记忆方法兴趣培养（不承诺功效）」",
+      "match": "substring"
+    },
+    {
+      "term": "开发右脑",
+      "category": "医疗功效类",
+      "risk": "教培相邻 虚假功效",
+      "alternative": "删除（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "提升智力",
+      "category": "医疗功效类",
+      "risk": "教培相邻 虚假功效",
+      "alternative": "「逻辑思维兴趣培养」",
+      "match": "substring"
+    },
+    {
+      "term": "增高",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "益智",
+      "category": "医疗功效类",
+      "risk": "需科学依据",
+      "alternative": "「不承诺功效」",
+      "match": "substring"
+    },
+    {
+      "term": "治疗",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不涉医疗宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "疗效",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不涉医疗宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "抗炎",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不涉医疗宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "消炎",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不涉医疗宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "治愈",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不涉医疗宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "根治",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不涉医疗宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "有效率XX%",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不宣传有效率」",
+      "match": "substring"
+    },
+    {
+      "term": "治愈率XX%",
+      "category": "医疗功效类",
+      "risk": "普通商品禁用",
+      "alternative": "「不宣传治愈率」",
+      "match": "substring"
+    },
+    {
+      "term": "当天见效",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "「不承诺功效」",
+      "match": "substring"
+    },
+    {
+      "term": "XX天痊愈",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "「不承诺痊愈」",
+      "match": "substring"
+    },
+    {
+      "term": "防癌",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "抗癌",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "排毒",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "安神助眠",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "降低近视度数",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "治愈近视",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "涉医疗宣传，无合规用法（需医疗机构资质）",
+      "match": "substring"
+    },
+    {
+      "term": "改善视力",
+      "category": "医疗功效类",
+      "risk": "虚假功效",
+      "alternative": "同上",
+      "match": "substring"
+    },
+    {
+      "term": "国旗",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "国歌",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "国徽",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "军旗",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "军歌",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "军徽",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "国家机关名义",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "国家机关工作人员形象",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "领导人形象",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "绝对禁用",
+      "match": "substring"
+    },
+    {
+      "term": "党和国家重大活动营销",
+      "category": "通用红线",
+      "risk": "广告法9条",
+      "alternative": "「删除，不当商业营销」",
+      "match": "substring"
+    },
+    {
+      "term": "校园内广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "教材教辅广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "练习册广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "文具广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "「仅实物销售，不夹带培训信息」",
+      "match": "substring"
+    },
+    {
+      "term": "教具广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "「仅实物销售，不夹带培训信息」",
+      "match": "substring"
+    },
+    {
+      "term": "校服广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "校车广告",
+      "category": "通用红线",
+      "risk": "双减 空间禁区",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "10周岁以下代言",
+      "category": "通用红线",
+      "risk": "广告法 未成年人",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "劝诱14岁以下未成年人购买",
+      "category": "通用红线",
+      "risk": "广告法 未成年人",
+      "alternative": "无合规用法（法定禁区）",
+      "match": "substring"
+    },
+    {
+      "term": "涉考作弊器材",
+      "category": "通用红线",
+      "risk": "违法",
+      "alternative": "无合规用法（违法）",
+      "match": "substring"
+    },
+    {
+      "term": "违规竞赛报名",
+      "category": "通用红线",
+      "risk": "双减 违规竞赛",
+      "alternative": "「仅限白名单竞赛」",
+      "match": "substring"
+    },
+    {
+      "term": "竞赛保奖",
+      "category": "通用红线",
+      "risk": "双减 违规竞赛",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "升学宴",
+      "category": "通用红线",
+      "risk": "不良风气营销",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "谢师宴",
+      "category": "通用红线",
+      "risk": "不良风气营销",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "一升二",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "二升三",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "三升四",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "四升五",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "五升六",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "六升七",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "七升八",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "八升九",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "小升初衔接",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "初升高衔接",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "新初一衔接",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "新高一衔接",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "暑期衔接班",
+      "category": "衔接年级词",
+      "risk": "衔接班判定",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "预科班",
+      "category": "衔接年级词",
+      "risk": "超前教学",
+      "alternative": "「同步学习（不超前）」",
+      "match": "substring"
+    },
+    {
+      "term": "先修班",
+      "category": "衔接年级词",
+      "risk": "超前教学",
+      "alternative": "「同步学习（不超前）」",
+      "match": "substring"
+    },
+    {
+      "term": "幼升小准备",
+      "category": "衔接年级词",
+      "risk": "隐形变异",
+      "alternative": "「不作为培训卖点宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "培训班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「非学科需明示素养属性；学科类禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "补习班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「非学科需明示素养属性；学科类禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "辅导班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「非学科需明示素养属性；学科类禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "课外辅导",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「非学科需明示素养属性；学科类禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "培优班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「非学科需明示素养属性；学科类禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "提高班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「非学科需明示素养属性；学科类禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "尖子班",
+      "category": "班型机构词",
+      "risk": "掐尖导向",
+      "alternative": "「分层教学（合规表述）」",
+      "match": "substring"
+    },
+    {
+      "term": "火箭班",
+      "category": "班型机构词",
+      "risk": "掐尖导向",
+      "alternative": "「分层教学合规表述」",
+      "match": "substring"
+    },
+    {
+      "term": "清北班",
+      "category": "班型机构词",
+      "risk": "掐尖导向",
+      "alternative": "「分层教学合规表述」",
+      "match": "substring"
+    },
+    {
+      "term": "实验班",
+      "category": "班型机构词",
+      "risk": "掐尖导向",
+      "alternative": "「分层教学合规表述」",
+      "match": "substring"
+    },
+    {
+      "term": "重点班",
+      "category": "班型机构词",
+      "risk": "掐尖导向",
+      "alternative": "「分层教学合规表述」",
+      "match": "substring"
+    },
+    {
+      "term": "快班",
+      "category": "班型机构词",
+      "risk": "掐尖导向",
+      "alternative": "「分层教学合规表述」",
+      "match": "substring"
+    },
+    {
+      "term": "冲刺班",
+      "category": "班型机构词",
+      "risk": "应试导向",
+      "alternative": "「考前复习方法指导」",
+      "match": "substring"
+    },
+    {
+      "term": "密训班",
+      "category": "班型机构词",
+      "risk": "应试导向",
+      "alternative": "「如实描述服务形式」",
+      "match": "substring"
+    },
+    {
+      "term": "封闭集训",
+      "category": "班型机构词",
+      "risk": "涉培训判定",
+      "alternative": "「非学科营类活动需合规」",
+      "match": "substring"
+    },
+    {
+      "term": "全日制班",
+      "category": "班型机构词",
+      "risk": "义务教育阶段违规",
+      "alternative": "义务教育阶段学科禁；非学科全日制（如艺术学校）需资质并如实描述",
+      "match": "substring"
+    },
+    {
+      "term": "全托",
+      "category": "班型机构词",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护服务」",
+      "match": "substring"
+    },
+    {
+      "term": "晚托",
+      "category": "班型机构词",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护服务」",
+      "match": "substring"
+    },
+    {
+      "term": "午托",
+      "category": "班型机构词",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护服务」",
+      "match": "substring"
+    },
+    {
+      "term": "托管班",
+      "category": "班型机构词",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护服务」",
+      "match": "substring"
+    },
+    {
+      "term": "一对一辅导",
+      "category": "班型机构词",
+      "risk": "隐形变异",
+      "alternative": "「未成年人学科禁用」",
+      "match": "substring"
+    },
+    {
+      "term": "小班课",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「如实描述班型」",
+      "match": "substring"
+    },
+    {
+      "term": "大班课",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「如实描述班型」",
+      "match": "substring"
+    },
+    {
+      "term": "试听课",
+      "category": "班型机构词",
+      "risk": "平台规避判定",
+      "alternative": "「体验活动（如实+标广告）」",
+      "match": "substring"
+    },
+    {
+      "term": "体验课",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「体验活动（如实+标广告）」",
+      "match": "substring"
+    },
+    {
+      "term": "开班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「平台内合规入口」",
+      "match": "substring"
+    },
+    {
+      "term": "招生",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「平台内合规入口」",
+      "match": "substring"
+    },
+    {
+      "term": "插班",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「如实描述」",
+      "match": "substring"
+    },
+    {
+      "term": "报名入口",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「平台内合规入口」",
+      "match": "substring"
+    },
+    {
+      "term": "课时",
+      "category": "班型机构词",
+      "risk": "品类敏感词",
+      "alternative": "「如实描述服务形式」",
+      "match": "substring"
+    },
+    {
+      "term": "上课",
+      "category": "班型机构词",
+      "risk": "品类敏感词(面向未成年)",
+      "alternative": "「如实描述服务形式（未成年人学科禁用）」",
+      "match": "substring"
+    },
+    {
+      "term": "月考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述，不作营销卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "期中",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述，不作营销卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "期末",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述，不作营销卖点」",
+      "match": "substring"
+    },
+    {
+      "term": "期中冲刺",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「阶段复习方法」",
+      "match": "substring"
+    },
+    {
+      "term": "期末冲刺",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「阶段复习方法」",
+      "match": "substring"
+    },
+    {
+      "term": "考前突击",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「阶段复习方法」",
+      "match": "substring"
+    },
+    {
+      "term": "考前密训",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「阶段复习方法」",
+      "match": "substring"
+    },
+    {
+      "term": "随堂测",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "周测",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "统考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "联考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "一模",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "二模",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "三模",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "零模",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "会考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "合格考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "学考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「客观陈述」",
+      "match": "substring"
+    },
+    {
+      "term": "选科",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "赋分",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "新高考",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "3+1+2",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "强基计划",
+      "category": "考试节点词",
+      "risk": "涉招生政策",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "综合评价",
+      "category": "考试节点词",
+      "risk": "涉招生政策",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "自主招生",
+      "category": "考试节点词",
+      "risk": "涉招生政策",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "指标到校",
+      "category": "考试节点词",
+      "risk": "涉招生政策",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "名额分配",
+      "category": "考试节点词",
+      "risk": "涉招生政策",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "点招",
+      "category": "考试节点词",
+      "risk": "违规招生",
+      "alternative": "无合规用法（违规招生）",
+      "match": "substring"
+    },
+    {
+      "term": "密考",
+      "category": "考试节点词",
+      "risk": "违规招生",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "签约进重点",
+      "category": "考试节点词",
+      "risk": "违规招生",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "特长生",
+      "category": "考试节点词",
+      "risk": "涉招生政策",
+      "alternative": "「相关培训需资质」",
+      "match": "substring"
+    },
+    {
+      "term": "艺考",
+      "category": "考试节点词",
+      "risk": "涉考培训需资质",
+      "alternative": "「相关培训需资质」",
+      "match": "substring"
+    },
+    {
+      "term": "体育中考",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「相关培训需资质」",
+      "match": "substring"
+    },
+    {
+      "term": "中考体育",
+      "category": "考试节点词",
+      "risk": "涉应试判定",
+      "alternative": "「相关培训需资质」",
+      "match": "substring"
+    },
+    {
+      "term": "摇号",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "公民同招",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "锁区",
+      "category": "考试节点词",
+      "risk": "涉政策敏感",
+      "alternative": "「转述官方公开政策并注明来源」",
+      "match": "substring"
+    },
+    {
+      "term": "学区房",
+      "category": "考试节点词",
+      "risk": "房地产+教育违规",
+      "alternative": "房地产广告涉教育误导，无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "学位房",
+      "category": "考试节点词",
+      "risk": "房地产+教育违规",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "择校",
+      "category": "考试节点词",
+      "risk": "涉违规导向",
+      "alternative": "「不承诺入学」",
+      "match": "substring"
+    },
+    {
+      "term": "借读",
+      "category": "考试节点词",
+      "risk": "涉违规导向",
+      "alternative": "「不承诺入学」",
+      "match": "substring"
+    },
+    {
+      "term": "国际学校",
+      "category": "考试节点词",
+      "risk": "涉资质判定",
+      "alternative": "「如实介绍资质」",
+      "match": "substring"
+    },
+    {
+      "term": "华杯赛",
+      "category": "竞赛类",
+      "risk": "违规竞赛",
+      "alternative": "「仅宣传白名单内合规竞赛」",
+      "match": "substring"
+    },
+    {
+      "term": "希望杯",
+      "category": "竞赛类",
+      "risk": "违规竞赛",
+      "alternative": "「仅宣传白名单内合规竞赛」",
+      "match": "substring"
+    },
+    {
+      "term": "迎春杯",
+      "category": "竞赛类",
+      "risk": "违规竞赛",
+      "alternative": "「仅宣传白名单内合规竞赛」",
+      "match": "substring"
+    },
+    {
+      "term": "AMC",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「不面向未成年人营销」",
+      "match": "substring"
+    },
+    {
+      "term": "袋鼠数学",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「不面向未成年人营销」",
+      "match": "substring"
+    },
+    {
+      "term": "信息学奥赛",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「不面向未成年人营销」",
+      "match": "substring"
+    },
+    {
+      "term": "NOIP",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「不面向未成年人营销」",
+      "match": "substring"
+    },
+    {
+      "term": "CSP",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「不面向未成年人营销」",
+      "match": "substring"
+    },
+    {
+      "term": "信奥赛",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「不面向未成年人营销」",
+      "match": "substring"
+    },
+    {
+      "term": "白名单竞赛",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「仅限名单内竞赛如实宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "竞赛辅导",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「仅限名单内竞赛如实宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "竞赛保送",
+      "category": "竞赛类",
+      "risk": "保证性承诺",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "科技特长生",
+      "category": "竞赛类",
+      "risk": "涉招生政策",
+      "alternative": "「不承诺升学利益」",
+      "match": "substring"
+    },
+    {
+      "term": "杯赛",
+      "category": "竞赛类",
+      "risk": "违规竞赛",
+      "alternative": "「仅宣传白名单内合规竞赛」",
+      "match": "substring"
+    },
+    {
+      "term": "竞赛集训",
+      "category": "竞赛类",
+      "risk": "涉竞赛营销",
+      "alternative": "「仅限名单内竞赛如实宣传」",
+      "match": "substring"
+    },
+    {
+      "term": "状元笔记",
+      "category": "学霸笔记类",
+      "risk": "受益者背书+应试",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "状元手写笔记",
+      "category": "学霸笔记类",
+      "risk": "受益者背书+应试",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "学霸笔记",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "满分笔记",
+      "category": "学霸笔记类",
+      "risk": "受益者背书+应试",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "高考状元",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "清北学霸",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "哈佛学霸",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "名校学霸授课",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "学长学姐笔记",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "状元经验分享",
+      "category": "学霸笔记类",
+      "risk": "受益者背书",
+      "alternative": "「真实来源学习资料，不借成绩背书」",
+      "match": "substring"
+    },
+    {
+      "term": "超级记忆",
+      "category": "记忆脑力类",
+      "risk": "夸大功效",
+      "alternative": "无合规用法（夸大功效）",
+      "match": "substring"
+    },
+    {
+      "term": "记忆法培训",
+      "category": "记忆脑力类",
+      "risk": "夸大功效(语境敏感)",
+      "alternative": "「记忆方法科普」",
+      "match": "substring"
+    },
+    {
+      "term": "照相记忆",
+      "category": "记忆脑力类",
+      "risk": "夸大功效",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "闪卡",
+      "category": "记忆脑力类",
+      "risk": "夸大功效(幼教)",
+      "alternative": "「如实描述教具用途」",
+      "match": "substring"
+    },
+    {
+      "term": "杜曼卡",
+      "category": "记忆脑力类",
+      "risk": "夸大功效(幼教)",
+      "alternative": "「如实描述教具用途」",
+      "match": "substring"
+    },
+    {
+      "term": "右脑开发",
+      "category": "记忆脑力类",
+      "risk": "伪科学+学科判定",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "量子速读",
+      "category": "记忆脑力类",
+      "risk": "伪科学",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "波动速读",
+      "category": "记忆脑力类",
+      "risk": "伪科学",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "蒙眼识字",
+      "category": "记忆脑力类",
+      "risk": "伪科学",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "全脑潜能开发",
+      "category": "记忆脑力类",
+      "risk": "伪科学+隐形变异",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "脑潜能",
+      "category": "记忆脑力类",
+      "risk": "伪科学",
+      "alternative": "无合规用法（伪科学）",
+      "match": "substring"
+    },
+    {
+      "term": "专注力训练",
+      "category": "记忆脑力类",
+      "risk": "涉培训判定(语境敏感)",
+      "alternative": "「如实描述活动性质」",
+      "match": "substring"
+    },
+    {
+      "term": "感统训练",
+      "category": "记忆脑力类",
+      "risk": "涉培训判定(语境敏感)",
+      "alternative": "「如实描述活动性质」",
+      "match": "substring"
+    },
+    {
+      "term": "初二现象",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「阶段学习特点科普（不渲染焦虑）」",
+      "match": "substring"
+    },
+    {
+      "term": "三年级滑坡",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「阶段学习特点科普（不渲染焦虑）」",
+      "match": "substring"
+    },
+    {
+      "term": "三年级现象",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「阶段学习特点科普（不渲染焦虑）」",
+      "match": "substring"
+    },
+    {
+      "term": "关键期",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑(语境敏感)",
+      "alternative": "「介绍年龄段特点（不制造紧迫感）」",
+      "match": "substring"
+    },
+    {
+      "term": "黄金期",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑(语境敏感)",
+      "alternative": "「介绍年龄段特点（不制造紧迫感）」",
+      "match": "substring"
+    },
+    {
+      "term": "敏感期",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑(语境敏感)",
+      "alternative": "「介绍年龄段特点（不制造紧迫感）」",
+      "match": "substring"
+    },
+    {
+      "term": "窗口期",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑(语境敏感)",
+      "alternative": "「介绍年龄段特点（不制造紧迫感）」",
+      "match": "substring"
+    },
+    {
+      "term": "最佳语言学习期",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「介绍年龄段特点（不制造紧迫感）」",
+      "match": "substring"
+    },
+    {
+      "term": "再不学就晚了",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择，科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "别人家孩子都在学",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择」",
+      "match": "substring"
+    },
+    {
+      "term": "不学就跟不上",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择，科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "再不补就跟不上了",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择，科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "上课坐不住",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "写作业磨蹭",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "孩子粗心马虎",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "厌学",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "叛逆期",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "沉迷手机",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "鸡娃",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "牛娃",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "普娃",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "素鸡",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "你家孩子成绩上不去",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑话术",
+      "alternative": "「描述常见现象并提供方法」",
+      "match": "substring"
+    },
+    {
+      "term": "90%的家长都不知道",
+      "category": "焦虑话术",
+      "risk": "误导话术",
+      "alternative": "「如实陈述并注明数据来源」",
+      "match": "substring"
+    },
+    {
+      "term": "90%的孩子都中招",
+      "category": "焦虑话术",
+      "risk": "误导话术",
+      "alternative": "「如实陈述并注明数据来源」",
+      "match": "substring"
+    },
+    {
+      "term": "不报就落后",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择，科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "不报就输在起跑线",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「为孩子多一种选择」",
+      "match": "substring"
+    },
+    {
+      "term": "孩子废了",
+      "category": "焦虑话术",
+      "risk": "损害未成年人身心健康",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "跟不上",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑(语境敏感)",
+      "alternative": "「描述现象并提供方法（不贬低孩子）」",
+      "match": "substring"
+    },
+    {
+      "term": "被淘汰",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择，科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "没前途",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑+损害未成年身心",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "考不上高中",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「中性介绍课程价值」",
+      "match": "substring"
+    },
+    {
+      "term": "考不上大学",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「中性介绍课程价值」",
+      "match": "substring"
+    },
+    {
+      "term": "学校教得差",
+      "category": "焦虑话术",
+      "risk": "贬低公立教育",
+      "alternative": "「尊重学校教育，定位为补充资源」",
+      "match": "substring"
+    },
+    {
+      "term": "老师不负责",
+      "category": "焦虑话术",
+      "risk": "贬低公立教育",
+      "alternative": "「尊重学校教育，定位为补充资源」",
+      "match": "substring"
+    },
+    {
+      "term": "公立没用",
+      "category": "焦虑话术",
+      "risk": "贬低公立教育",
+      "alternative": "「尊重学校教育，定位为补充资源」",
+      "match": "substring"
+    },
+    {
+      "term": "必须课外补",
+      "category": "焦虑话术",
+      "risk": "贬低公立教育",
+      "alternative": "「尊重学校教育，定位为补充资源」",
+      "match": "substring"
+    },
+    {
+      "term": "你家孩子不学就掉队",
+      "category": "焦虑话术",
+      "risk": "贩卖焦虑",
+      "alternative": "「按需选择，科学规划」",
+      "match": "substring"
+    },
+    {
+      "term": "别人都报了你不报",
+      "category": "焦虑话术",
+      "risk": "对比施压",
+      "alternative": "「按需选择」",
+      "match": "substring"
+    },
+    {
+      "term": "最后XX个名额",
+      "category": "直播导购话术",
+      "risk": "虚假稀缺",
+      "alternative": "「名额有限（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "今天下单送资料",
+      "category": "直播导购话术",
+      "risk": "需明示赠品信息",
+      "alternative": "「写明赠品明细与发放方式」",
+      "match": "substring"
+    },
+    {
+      "term": "学完就能",
+      "category": "直播导购话术",
+      "risk": "结果承诺",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "三天见效",
+      "category": "直播导购话术",
+      "risk": "结果承诺",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "一周见效",
+      "category": "直播导购话术",
+      "risk": "结果承诺",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "不报就亏了",
+      "category": "直播导购话术",
+      "risk": "诱导",
+      "alternative": "「按需购买」",
+      "match": "substring"
+    },
+    {
+      "term": "名额不多",
+      "category": "直播导购话术",
+      "risk": "虚假稀缺",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "内部讲义",
+      "category": "直播导购话术",
+      "risk": "虚假稀缺+命题关联",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "绝密资料",
+      "category": "直播导购话术",
+      "risk": "虚假稀缺",
+      "alternative": "「原创资料（如实描述）」",
+      "match": "substring"
+    },
+    {
+      "term": "核心资料",
+      "category": "直播导购话术",
+      "risk": "虚假稀缺(语境敏感)",
+      "alternative": "「原创资料（如实描述）」",
+      "match": "substring"
+    },
+    {
+      "term": "提分资料包",
+      "category": "直播导购话术",
+      "risk": "应试+夸大",
+      "alternative": "「学习资料包（不含提分含义）」",
+      "match": "substring"
+    },
+    {
+      "term": "上岸资料",
+      "category": "直播导购话术",
+      "risk": "应试导向",
+      "alternative": "「学习资料（不含结果承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "免费领资料",
+      "category": "直播导购话术",
+      "risk": "需真实可兑现",
+      "alternative": "「免费领取需真实可兑现并写明条件」",
+      "match": "substring"
+    },
+    {
+      "term": "今日专属价",
+      "category": "直播导购话术",
+      "risk": "需明示时限",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "院长/校长亲授",
+      "category": "直播导购话术",
+      "risk": "需资质可证",
+      "alternative": "「如实介绍商品与活动规则」",
+      "match": "substring"
+    },
+    {
+      "term": "MK",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(密考)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "DZ",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(点招)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "QY",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(签约)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "KS",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(考试)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "BS",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(杯赛)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "JG",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(机构)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "MS",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(面试)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "RY",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(入营)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "YSB",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(优生班)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "TB",
+      "category": "黑话缩写",
+      "risk": "规避审查黑话(同步/同步班)",
+      "alternative": "停止使用缩写规避",
+      "match": "substring"
+    },
+    {
+      "term": "帮写作业",
+      "category": "作业相关",
+      "risk": "违规",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "代写作业",
+      "category": "作业相关",
+      "risk": "违规",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "作业代管",
+      "category": "作业相关",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护」",
+      "match": "substring"
+    },
+    {
+      "term": "作业托管",
+      "category": "作业相关",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护」",
+      "match": "substring"
+    },
+    {
+      "term": "看护+辅导",
+      "category": "作业相关",
+      "risk": "隐形变异",
+      "alternative": "「仅提供看护，不含学科辅导」",
+      "match": "substring"
+    },
+    {
+      "term": "带写作业",
+      "category": "作业相关",
+      "risk": "违规",
+      "alternative": "无合规用法",
+      "match": "substring"
+    },
+    {
+      "term": "逆袭清北",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "一个月从倒数到前五",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "「删除结果承诺，改为学习过程描述」",
+      "match": "substring"
+    },
+    {
+      "term": "学渣变学霸",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "「稳步进步（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "从不及格到满分",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "「稳步进步（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "年级前十",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "全班第一",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "上岸985",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "删除",
+      "match": "substring"
+    },
+    {
+      "term": "逆袭学霸",
+      "category": "效果表述",
+      "risk": "结果承诺",
+      "alternative": "「稳步进步（不承诺）」",
+      "match": "substring"
+    },
+    {
+      "term": "空前绝后",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「特色亮点介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "最划算",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「性价比高」",
+      "match": "substring"
+    },
+    {
+      "term": "完全",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「大部分（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "全部",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「大部分（如实）」",
+      "match": "substring"
+    },
+    {
+      "term": "保证",
+      "category": "绝对化补充",
+      "risk": "效果承诺/绝对化",
+      "alternative": "「不打包票，描述方法与过程」",
+      "match": "substring"
+    },
+    {
+      "term": "承诺",
+      "category": "绝对化补充",
+      "risk": "效果承诺/绝对化",
+      "alternative": "「不打包票，描述方法与过程」",
+      "match": "substring"
+    },
+    {
+      "term": "必然",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「大概率（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "必须",
+      "category": "绝对化补充",
+      "risk": "绝对化(语境敏感)",
+      "alternative": "「建议（语境敏感）」",
+      "match": "substring"
+    },
+    {
+      "term": "肯定",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「普遍反馈（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "一定",
+      "category": "绝对化补充",
+      "risk": "广告法9条",
+      "alternative": "「大概率（需依据）」",
+      "match": "substring"
+    },
+    {
+      "term": "错过再等一年",
+      "category": "逼单价格",
+      "risk": "虚假紧迫",
+      "alternative": "「写明下次活动时间（真实）」",
+      "match": "substring"
+    },
+    {
+      "term": "今晚截止",
+      "category": "逼单价格",
+      "risk": "虚假紧迫(需真实)",
+      "alternative": "「写明真实截止时间」",
+      "match": "substring"
+    },
+    {
+      "term": "封单",
+      "category": "逼单价格",
+      "risk": "直播违规行为",
+      "alternative": "「停止憋单行为」",
+      "match": "substring"
+    },
+    {
+      "term": "清仓",
+      "category": "逼单价格",
+      "risk": "虚假紧迫",
+      "alternative": "「如实描述库存状态」",
+      "match": "substring"
+    },
+    {
+      "term": "库存紧张",
+      "category": "逼单价格",
+      "risk": "虚假紧迫(需如实)",
+      "alternative": "「如实描述库存」",
+      "match": "substring"
+    },
+    {
+      "term": "外面卖XX今天9.9",
+      "category": "逼单价格",
+      "risk": "虚构原价(需7天真实成交依据)",
+      "alternative": "「日常售价+活动价均需真实成交依据」",
+      "match": "substring"
+    },
+    {
+      "term": "先涨后降",
+      "category": "逼单价格",
+      "risk": "价格欺诈",
+      "alternative": "「按真实成交价如实标注」",
+      "match": "substring"
+    },
+    {
+      "term": "虚假倒计时",
+      "category": "逼单价格",
+      "risk": "价格欺诈",
+      "alternative": "「倒计时需与真实库存一致」",
+      "match": "substring"
+    },
+    {
+      "term": "无条件退款",
+      "category": "逼单价格",
+      "risk": "虚假承诺",
+      "alternative": "「按平台官方售后流程处理」",
+      "match": "substring"
+    },
+    {
+      "term": "不满意就退",
+      "category": "逼单价格",
+      "risk": "虚假承诺",
+      "alternative": "「按平台官方售后流程处理」",
+      "match": "substring"
+    },
+    {
+      "term": "不好用全额退",
+      "category": "逼单价格",
+      "risk": "虚假承诺",
+      "alternative": "「按平台官方售后流程处理」",
+      "match": "substring"
+    },
+    {
+      "term": "包退包换",
+      "category": "逼单价格",
+      "risk": "虚假承诺",
+      "alternative": "「按平台官方售后流程处理」",
+      "match": "substring"
+    },
+    {
+      "term": "90%学员提分",
+      "category": "资质数据",
+      "risk": "虚假数据(需真实依据)",
+      "alternative": "「数据需真实并标明出处」",
+      "match": "substring"
+    },
+    {
+      "term": "80%上岸",
+      "category": "资质数据",
+      "risk": "虚假数据",
+      "alternative": "「数据需真实并标明出处」",
+      "match": "substring"
+    },
+    {
+      "term": "10万+学员",
+      "category": "资质数据",
+      "risk": "虚假数据(无依据)",
+      "alternative": "「数据需真实并标明出处」",
+      "match": "substring"
+    },
+    {
+      "term": "全网百万粉丝",
+      "category": "资质数据",
+      "risk": "虚假数据(无依据)",
+      "alternative": "「数据需真实并标明出处」",
+      "match": "substring"
+    },
+    {
+      "term": "抖音官方",
+      "category": "资质数据",
+      "risk": "冒充平台官方",
+      "alternative": "「不得冒充平台官方」",
+      "match": "substring"
+    },
+    {
+      "term": "独家授权",
+      "category": "资质数据",
+      "risk": "需真实凭证",
+      "alternative": "「展示真实授权文件」",
+      "match": "substring"
+    },
+    {
+      "term": "前XX名校校长",
+      "category": "资质数据",
+      "risk": "需资质可证",
+      "alternative": "「教师真实履历（可查证）」",
+      "match": "substring"
+    },
+    {
+      "term": "资深命题人",
+      "category": "资质数据",
+      "risk": "广告法24条 考试机构人员关联",
+      "alternative": "「教师资质如实介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "AI配音未标注",
+      "category": "AI内容标注",
+      "risk": "2026新规 必须标注AI生成/AI辅助",
+      "alternative": "「标注：本内容由AI辅助生成」",
+      "match": "substring"
+    },
+    {
+      "term": "AI生成课件未标注",
+      "category": "AI内容标注",
+      "risk": "2026新规 必须标注",
+      "alternative": "「标注：本课件由AI辅助生成」",
+      "match": "substring"
+    },
+    {
+      "term": "AI特效未标注",
+      "category": "AI内容标注",
+      "risk": "2026新规 必须标注",
+      "alternative": "「标注：本内容由AI辅助生成」",
+      "match": "substring"
+    },
+    {
+      "term": "AI剪辑未标注",
+      "category": "AI内容标注",
+      "risk": "2026新规 必须标注",
+      "alternative": "「标注：本内容由AI辅助生成」",
+      "match": "substring"
+    },
+    {
+      "term": "AI数字人未标注",
+      "category": "AI内容标注",
+      "risk": "2026新规 必须标注",
+      "alternative": "「标注：数字人为AI生成」",
+      "match": "substring"
+    },
+    {
+      "term": "AI生成学员案例",
+      "category": "AI内容标注",
+      "risk": "虚假宣传+必须标注",
+      "alternative": "「真实案例+授权，AI内容须标注」",
+      "match": "substring"
+    },
+    {
+      "term": "证书保拿",
+      "category": "素质教育类",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「考级备考指导（不承诺通过）」",
+      "match": "substring"
+    },
+    {
+      "term": "考级包过",
+      "category": "素质教育类",
+      "risk": "广告法24条 保证性承诺",
+      "alternative": "「考级备考指导（不承诺通过）」",
+      "match": "substring"
+    },
+    {
+      "term": "对升学有帮助",
+      "category": "素质教育类",
+      "risk": "暗示升学利益",
+      "alternative": "「培养综合素养（不关联升学）」",
+      "match": "substring"
+    },
+    {
+      "term": "学历提升捷径",
+      "category": "成人教育类",
+      "risk": "误导表述",
+      "alternative": "「正规学历途径介绍」",
+      "match": "substring"
+    },
+    {
+      "term": "展示学员成绩单",
+      "category": "内容违规",
+      "risk": "泄露未成年人隐私",
+      "alternative": "「停止展示，涉未成年人隐私」",
+      "match": "substring"
+    },
+    {
+      "term": "晒聊天记录",
+      "category": "内容违规",
+      "risk": "泄露隐私+虚假宣传风险",
+      "alternative": "「停止展示，取得授权并脱敏」",
+      "match": "substring"
+    },
+    {
+      "term": "未经授权教材",
+      "category": "内容违规",
+      "risk": "侵权",
+      "alternative": "「使用授权或自研内容」",
+      "match": "substring"
+    },
+    {
+      "term": "未经授权试题",
+      "category": "内容违规",
+      "risk": "侵权",
+      "alternative": "「使用授权或自研内容」",
+      "match": "substring"
+    },
+    {
+      "term": "盗版课件",
+      "category": "内容违规",
+      "risk": "侵权",
+      "alternative": "「使用授权或自研内容」",
+      "match": "substring"
+    },
+    {
+      "term": "展示未成年人正面清晰肖像未授权",
+      "category": "内容违规",
+      "risk": "未成年人肖像风险",
+      "alternative": "「取得监护人授权后使用」",
+      "match": "substring"
+    }
+  ]
+}

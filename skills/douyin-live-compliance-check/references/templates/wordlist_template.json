@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "id": "my_wordlist",
+    "title": "示例词表（占位模板，请替换为真实内容）",
+    "version": "1.0",
+    "source_file": "原始资料文件名（如 xxx.xlsx）",
+    "generated_at": "YYYY-MM-DD",
+    "notes": "抽取口径说明"
+  },
+  "entries": [
+    {
+      "term": "示例违规词A",
+      "category": "示例分类",
+      "risk": "示例风险点（如：广告法9条）",
+      "alternative": "示例合规替代说法",
+      "severity": "high",
+      "match": "substring"
+    },
+    {
+      "term": "示例违规词B",
+      "category": "示例分类",
+      "risk": "示例风险点",
+      "alternative": "示例合规替代说法"
+    },
+    {
+      "term": "示例X个名额",
+      "category": "示例分类",
+      "risk": "示例风险点（X 为数字占位符）",
+      "alternative": "示例合规替代说法"
+    },
+    {
+      "term": "示例正则词条",
+      "match": "regex",
+      "pattern": "示例[0-9]+词",
+      "category": "示例分类",
+      "risk": "示例风险点（正则匹配）"
+    }
+  ],
+  "rules": [
+    {
+      "text": "示例描述性规则整句（不参与字面匹配，仅供人工复核）",
+      "section": "示例章节",
+      "rule": "规则摘要",
+      "reason": "描述性条款，不做字面匹配"
+    }
+  ],
+  "alternative_bank": [
+    "示例合规话术1",
+    "示例合规话术2"
+  ]
+}

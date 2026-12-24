@@ -4,6 +4,14 @@
 
 An agent skill for the workflow everyone actually uses: you see a viral post listing "9 skills you must install", you throw the link at your agent, and you want the good stuff installed and the garbage filtered out. This skill makes that pipeline explicit, repeatable, and safe.
 
+
+## Skills in this repo
+
+| Skill | What it does |
+|---|---|
+| [`post-auto-installer`](skills/post-auto-installer/SKILL.md) | Read a shared post in full, verify every skill/tool it mentions, auto-install pure-text skills, hold anything executable for approval. |
+| [`douyin-live-compliance-check`](skills/douyin-live-compliance-check/SKILL.md) | 抖音直播违规词检测：多词表归一化匹配（K12 违禁词 1,086 条 + 直播红线词 116 条），返回命中词、所属词表、风险点与合规替代说法，纯标准库 Python。 |
+
 ## The problem
 
 - **Viral posts fabricate repositories.** In one real case that motivated this skill, a viral post listed 9 "must-install" repos — every single one was made up. Agents that trust listicles will happily "install" things that don't exist, or worse, install a lookalike mirror someone registered to catch the traffic.
@@ -36,7 +44,7 @@ With the [skills CLI](https://skills.sh):
 npx skills add neil1225-hub/education-growth
 ```
 
-Or manually: copy `skills/post-auto-installer/` into your agent's skills directory (e.g. `~/.claude/skills/`, or your framework's equivalent) so that `SKILL.md` is discoverable.
+Or manually: copy `skills/post-auto-installer/` (or `skills/douyin-live-compliance-check/`) into your agent's skills directory (e.g. `~/.claude/skills/`, or your framework's equivalent) so that `SKILL.md` is discoverable.
 
 ## Usage
 
@@ -96,7 +104,7 @@ Yes — edit the "Install decision" section. Some users auto-install nothing; ot
 
 爆款帖会编造仓库（真实案例：一条帖子列了 9 个仓库，全部是假的），skill 仓库还可能夹带脚本和安装器。这个 skill 把流水线固定下来：读原文 → 提取可安装项 → 逐个打开核实（确认存在、读完 SKILL.md、盘点脚本）→ 纯文本 skill 审查通过自动装，带脚本/二进制的一律先汇报等你点头 → 给回执（装了什么、没装什么及原因、还差什么才能用）。
 
-安装：`npx skills add neil1225-hub/education-growth`，或把 `skills/post-auto-installer/` 复制到你的 agent skills 目录。使用：直接把帖子链接发给 agent，说「学一下/装一下」，或只发链接即可。
+安装：`npx skills add neil1225-hub/education-growth`，或把 `skills/post-auto-installer/` 复制到你的 agent skills 目录。本仓库还有第二个 skill：`douyin-live-compliance-check`（抖音直播违规词检测，K12 违禁词 + 直播红线词多词表扫描，见 `skills/douyin-live-compliance-check/`）。使用：直接把帖子链接发给 agent，说「学一下/装一下」，或只发链接即可。
 
 ## License
 

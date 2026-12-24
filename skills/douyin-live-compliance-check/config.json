@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "name": "douyin-live-compliance-check",
+    "title": "抖音直播违规词检测",
+    "version": "1.0.0",
+    "updated_at": "2026-12-24",
+    "description": "读取多个词表文件（.json/.csv/.tsv），对输入文本做归一化匹配，返回命中词、所属词表文件、分类、风险点与合规替代说法。"
+  },
+  "wordlists": [
+    {
+      "id": "k12_banned_words",
+      "path": "wordlists/k12_banned_words.json",
+      "enabled": true,
+      "note": "抖音 K12 相关违禁词大全（源：抖音k12相关违禁词大全.xlsx，1086 条）"
+    },
+    {
+      "id": "live_redline_2026_06",
+      "path": "wordlists/live_redline_2026_06.json",
+      "enabled": true,
+      "note": "抖音直播红线词 2026.6 月版（源：抖音直播红线词-2026.6月.docx，116 条 + 8 条描述性规则）"
+    }
+  ],
+  "options": {
+    "nfkc": true,
+    "casefold": true,
+    "ignore_whitespace": true,
+    "min_term_length": 2,
+    "ascii_word_boundary": true,
+    "enable_placeholder": true,
+    "overlap": "longest",
+    "context_chars": 12
+  },
+  "severity": {
+    "default": "medium",
+    "by_wordlist": {
+      "live_redline_2026_06": "high"
+    },
+    "by_category": {
+      "high": [
+        "效果承诺",
+        "升学应试",
+        "超前教学",
+        "隐形变异",
+        "制造焦虑",
+        "焦虑话术",
+        "师资实力",
+        "数据引证",
+        "资质数据",
+        "命题关联",
+        "背书代言",
+        "内容违规",
+        "通用红线",
+        "直播导购话术",
+        "逼单价格",
+        "稀缺诱导",
+        "时限模糊",
+        "学科内容词",
+        "学科伪装词",
+        "班型机构词",
+        "作业相关",
+        "效果表述",
+        "考试节点词",
+        "竞赛类",
+        "衔接年级词",
+        "学霸笔记类",
+        "渠道导流",
+        "AI内容标注",
+        "医疗功效类",
+        "迷信玄学",
+        "低俗不文明",
+        "歧视类",
+        "权威认证",
+        "绝对化-一系",
+        "绝对化-最系",
+        "绝对化-级极系",
+        "绝对化-首家国系",
+        "绝对化-品牌系"
+      ],
+      "low": [
+        "绝对化补充",
+        "虚假夸大",
+        "价格促销",
+        "记忆脑力类",
+        "黑话缩写",
+        "素质教育类",
+        "成人教育类"
+      ]
+    }
+  },
+  "exempt_phrases": [
+    "英文分级阅读电子读物",
+    "原版英文绘本库",
+    "英文原版绘本阅读",
+    "英文原版读物",
+    "原版阅读素材",
+    "培养阅读兴趣",
+    "阅读打卡",
+    "启蒙阅读会员",
+    "全馆绘本会员",
+    "英文原版绘本",
+    "原版绘本阅读"
+  ],
+  "ignore_terms": [],
+  "notes": [
+    "exempt_phrases 只收录明确给出的整句白名单说法；命中区间完全落在白名单短语内时不计入结果（summary.suppressed_by_allowlist 记录被豁免处数）。",
+    "不同词表之间可能存在口径冲突——冲突项未做白名单豁免，仍会命中，需人工按最新口径判定，详见 references/conflicts.md。",
+    "min_term_length=2 会跳过单字词条（如词表中的「1」），需要时加 --include-short-terms。"
+  ]
+}

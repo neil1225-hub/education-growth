@@ -1,0 +1,920 @@
+{
+  "meta": {
+    "id": "live_redline_2026_06",
+    "title": "抖音直播红线词（2026.6 月版）",
+    "version": "2026.6",
+    "source_file": "抖音直播红线词-2026.6月.docx",
+    "generated_at": "2026-12-24",
+    "notes": "抽取第一～七节「❌ 严禁」块中的顿号分隔词条 + 表格「违禁表述|合规替代」；含括号解释 / 斜杠 / 整句描述的条款不参与字面匹配，收入 rules 供人工复核；「✅ 替代/合规」块收入 alternative_bank 作为合规话术参考。",
+    "entries": 116,
+    "rules": 8,
+    "alternative_bank": 41
+  },
+  "entries": [
+    {
+      "term": "第一",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "唯一",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "全网第一",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "顶级",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "终极",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "首选",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "首发",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "世界级",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "国家级",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "顶尖",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "极致",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "完美",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "绝无仅有",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "空前绝后",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "永久",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "无敌",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最强",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最好",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最高",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最低价",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最便宜",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最划算",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "100%",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "百分百",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "完全",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "全部",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "绝对",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "肯定",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "一定",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必然",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必须",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保证",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "承诺",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "稳过",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必过",
+      "category": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "risk": "绝对不能说的「极限词」（广告法 + 平台红线）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "包过",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保过",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "系统学习，掌握核心考点",
+      "match": "substring"
+    },
+    {
+      "term": "一次通过",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "一次通关",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "不过退款",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "不过包赔",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保录取",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保上岸",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必提分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "7 天提 20 分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "30 天逆袭",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "秒提分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "快速提分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "轻松满分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "学完必过",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "学完就能考高分",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "学霸同款",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "学渣逆袭",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必考点",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必考题型",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "押题",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "押重",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "精准命中",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "考情预测",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "提升排名",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "全班前几",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "年级排名",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "奥数",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "奥赛",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "竞赛保奖",
+      "category": "教育直播「效果承诺类」（重灾区，封号级）",
+      "risk": "教育直播「效果承诺类」（重灾区，封号级）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "超前教学",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "超纲学习",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "抢先学",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "领跑新学期",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "升学捷径",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保录名额",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "名师提分",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "提分神器",
+      "category": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "risk": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "不报就落后",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "不报就输在起跑线",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "孩子废了",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "跟不上",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "被淘汰",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "没前途",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "学校教得差",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·贬低学校、老师、公立教育",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "老师不负责",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·贬低学校、老师、公立教育",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "公立没用",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·贬低学校、老师、公立教育",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "必须课外补",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·贬低学校、老师、公立教育",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "别人家孩子都在学",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·对比打压",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "你家孩子不学就掉队",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·对比打压",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "别人都报了你不报",
+      "category": "制造教育焦虑类（2026 重点严查）",
+      "risk": "制造教育焦虑类（2026 重点严查）·对比打压",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "最后 3 个名额",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "仅限今天",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "马上涨价",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "错过再等一年",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "今晚截止",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "封单",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "清仓",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "库存紧张",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "无条件退款",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "不满意就退",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "不好用全额退",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "假一赔十",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "包退包换",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "加微信",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）·诱导私域",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "进群",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）·诱导私域",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "看资料",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）·诱导私域",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "领秘籍",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）·诱导私域",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "私信我",
+      "category": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "risk": "逼单 / 憋单 / 价格套路（2026 新规高压）·诱导私域",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "抖音官方",
+      "category": "师资 / 资质 / 虚假宣传（高风险）",
+      "risk": "师资 / 资质 / 虚假宣传（高风险）·冒充官方",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "教育部门指定",
+      "category": "师资 / 资质 / 虚假宣传（高风险）",
+      "risk": "师资 / 资质 / 虚假宣传（高风险）·冒充官方",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "独家授权",
+      "category": "师资 / 资质 / 虚假宣传（高风险）",
+      "risk": "师资 / 资质 / 虚假宣传（高风险）·冒充官方",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "特供",
+      "category": "师资 / 资质 / 虚假宣传（高风险）",
+      "risk": "师资 / 资质 / 虚假宣传（高风险）·冒充官方",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "专供",
+      "category": "师资 / 资质 / 虚假宣传（高风险）",
+      "risk": "师资 / 资质 / 虚假宣传（高风险）·冒充官方",
+      "alternative": "",
+      "match": "substring"
+    },
+    {
+      "term": "保证提分",
+      "category": "口播违禁表述（表格）",
+      "risk": "广告法/平台红线（原文表格：违禁表述）",
+      "alternative": "帮助梳理知识框架，提升学习效率",
+      "match": "substring"
+    },
+    {
+      "term": "名师授课",
+      "category": "口播违禁表述（表格）",
+      "risk": "广告法/平台红线（原文表格：违禁表述）",
+      "alternative": "经验丰富的老师主讲",
+      "match": "substring"
+    },
+    {
+      "term": "一周见效",
+      "category": "口播违禁表述（表格）",
+      "risk": "广告法/平台红线（原文表格：违禁表述）",
+      "alternative": "坚持学习，逐步看到进步",
+      "match": "substring"
+    },
+    {
+      "term": "销量第一",
+      "category": "口播违禁表述（表格）",
+      "risk": "广告法/平台红线（原文表格：违禁表述）",
+      "alternative": "受到很多家长/学员的认可",
+      "match": "substring"
+    },
+    {
+      "term": "真题",
+      "category": "口播违禁表述（表格）",
+      "risk": "广告法/平台红线（原文表格：违禁表述）",
+      "alternative": "历年考察方向、高频考点",
+      "match": "substring"
+    },
+    {
+      "term": "包上名校",
+      "category": "口播违禁表述（表格）",
+      "risk": "广告法/平台红线（原文表格：违禁表述）",
+      "alternative": "助力孩子充分发挥潜力",
+      "match": "substring"
+    }
+  ],
+  "rules": [
+    {
+      "text": "义务教育阶段（小学 / 初中）** 学科类课程（语数英物化生史地政）** 直播 / 售卖",
+      "section": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "rule": "义务教育阶段（小学 / 初中）** 学科类课程（语数英物化生史地政）** 直播 / 售卖",
+      "reason": "含括号解释的描述性条款，不做字面匹配"
+    },
+    {
+      "text": "高中阶段学科类同步 / 提分 / 应试课程（非学科类如兴趣、素养可）",
+      "section": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "rule": "高中阶段学科类同步 / 提分 / 应试课程（非学科类如兴趣、素养可）",
+      "reason": "含括号解释的描述性条款，不做字面匹配"
+    },
+    {
+      "text": "超前教学、超纲学习、抢先学、领跑新学期、提前学完小学 / 初中内容",
+      "section": "K12 / 学科类「双减红线」（直接下架 + 封号）",
+      "rule": "提前学完小学 / 初中内容",
+      "reason": "描述性条款/含解释，不做字面匹配"
+    },
+    {
+      "text": "不报就落后、不报就输在起跑线、孩子废了、跟不上、被淘汰、没前途、考不上高中 / 大学",
+      "section": "制造教育焦虑类（2026 重点严查）",
+      "rule": "考不上高中 / 大学",
+      "reason": "描述性条款/含解释，不做字面匹配"
+    },
+    {
+      "text": "虚假原价：外面卖 199，今天 9.9（无 7 天真实成交价依据）",
+      "section": "逼单 / 憋单 / 价格套路（2026 新规高压）",
+      "rule": "虚假原价：外面卖 199，今天 9.9（无 7 天真实成交价依据）",
+      "reason": "含括号解释的描述性条款，不做字面匹配"
+    },
+    {
+      "text": "虚假名师：985/211 毕业、资深命题人、阅卷组老师、前 XX 名校校长 / 特级教师（无资质证明）",
+      "section": "师资 / 资质 / 虚假宣传（高风险）",
+      "rule": "虚假名师：985/211 毕业、资深命题人、阅卷组老师、前 XX 名校校长 / 特级教师（无资质证明）",
+      "reason": "含括号解释的描述性条款，不做字面匹配"
+    },
+    {
+      "text": "虚假数据：90% 学员提分、80% 上岸、10 万 + 学员、全网百万粉丝（无真实依据）",
+      "section": "师资 / 资质 / 虚假宣传（高风险）",
+      "rule": "虚假数据：90% 学员提分、80% 上岸、10 万 + 学员、全网百万粉丝（无真实依据）",
+      "reason": "含括号解释的描述性条款，不做字面匹配"
+    },
+    {
+      "text": "AI 配音、AI 生成课件、AI 特效、AI 剪辑不标注（必须清晰标注「AI 生成 / AI 辅助」）",
+      "section": "AI 内容标注红线（2026 新增）",
+      "rule": "AI 配音、AI 生成课件、AI 特效、AI 剪辑不标注（必须清晰标注「AI 生成 / AI 辅助」）",
+      "reason": "含括号解释的描述性条款，不做字面匹配"
+    }
+  ],
+  "alternative_bank": [
+    "更优",
+    "优选",
+    "高口碑",
+    "热销",
+    "广受好评",
+    "多数学员反馈",
+    "大概率",
+    "有助于",
+    "建议",
+    "推荐",
+    "系统学习",
+    "夯实基础",
+    "掌握方法",
+    "提升能力",
+    "梳理重点",
+    "熟悉题型",
+    "提高应试技巧",
+    "助力备考",
+    "成人教育",
+    "职业考证",
+    "考研",
+    "公考",
+    "留学",
+    "语言（成人）",
+    "兴趣素养",
+    "家庭教育（非学科）",
+    "为孩子多一种选择",
+    "拓宽视野",
+    "培养兴趣",
+    "提升综合能力",
+    "科学规划学习",
+    "优惠截止至 X 月 X 日 23:59",
+    "本次活动价 XX 元",
+    "日常售价 XX 元",
+    "名额有限（如实）",
+    "平台售后完善",
+    "按官方流程处理",
+    "老师简介如实（真实学历 / 教龄 / 证书可查）",
+    "学员反馈真实截图",
+    "数据标注来源",
+    "口播 + 画面字幕：本课件部分内容由 AI 辅助生成"
+  ]
+}
