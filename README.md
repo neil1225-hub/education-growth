@@ -11,6 +11,10 @@ An agent skill for the workflow everyone actually uses: you see a viral post lis
 |---|---|
 | [`post-auto-installer`](skills/post-auto-installer/SKILL.md) | Read a shared post in full, verify every skill/tool it mentions, auto-install pure-text skills, hold anything executable for approval. |
 | [`douyin-live-compliance-check`](skills/douyin-live-compliance-check/SKILL.md) | 抖音直播违规词检测：多词表归一化匹配（K12 违禁词 1,086 条 + 直播红线词 116 条），返回命中词、所属词表、风险点与合规替代说法，纯标准库 Python。 |
+| [`daily-iteration-loop`](skills/daily-iteration-loop/SKILL.md) | 每日自我迭代总循环：公众号 + 小游戏两条业务线，搜索热点→选题/迭代→发版→数据复盘正循环。 |
+| [`daily-evolution-scout`](skills/daily-evolution-scout/SKILL.md) | 每天刷 X/抖音/Google 收集新发现，100 分评分筛选，每天最多报 5 个。 |
+| [`xiaozhan-agent-pipeline`](skills/xiaozhan-agent-pipeline/SKILL.md) | 抖音小站小游戏七岗流水线：热点侦察→策划→产品→研发UI→审核→发布→数据复盘。 |
+| [`skunk-works-pipeline`](skills/skunk-works-pipeline/SKILL.md) | 臭鼬工厂式 AI 组织：消除协调税、端到端闭环、PDE、质量左移。 |
 
 ## The problem
 
