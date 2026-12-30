@@ -1,0 +1,12 @@
+# 短视频爆款分析+文案仿制 流水线依赖
+# 安装：运行技能目录下的 setup_env.sh (Linux/macOS) 或 setup_env.ps1 (Windows)
+# 会在技能目录内建 .venv 并安装以下包。
+
+faster-whisper==1.2.1
+imageio-ffmpeg
+reportlab>=4.0
+python-docx
+pypdf
+Pillow
+# playwright 可选：仅当需要 chromium 高清渲染 PDF 时安装（不装也能用 reportlab 兜底）
+# playwright

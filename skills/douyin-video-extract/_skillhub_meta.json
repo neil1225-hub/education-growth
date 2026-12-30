@@ -1,0 +1,10 @@
+{
+  "name": "抖音视频拆解",
+  "installedAt": 1791610934747,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2102230180837560320",
+  "description_zh": "把一条抖音链接变成原片、带时间戳的逐句文案、互动数据与形态分析报告。",
+  "description_en": "Turn a Douyin video link into the original clip, a timestamped transcript, engagement stats and a structured teardown report.",
+  "iconSource": "letter:auto"
+}

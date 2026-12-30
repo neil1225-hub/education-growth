@@ -1,0 +1,12 @@
+{
+  "name": "爆款视频拆解·短视频复刻",
+  "installedAt": 1798601041108,
+  "source": "marketplace",
+  "version": "0.5.3",
+  "skillId": "skill_2096606109148483584",
+  "description_zh": "粘一个视频链接，或者把文件截图交给它：把一条跑出来的短视频拆成钩子、中段和转化引导，再把这套结构套到你自己的选题上，出分镜表、分镜图、口播——镜头简单、时长在单条模型上限内就交付一条由开场画面动起来的竖屏短片，卡点多或时长超限就按分段交付素材，配一条完整口播音轨、字幕和带时间码的剪辑清单。",
+  "description_en": "Paste the link or bring the file, break a short video that worked into its hook, beats, and call to action, then rebuild that structure around your own subject as a shot list, beat frames, and narration — delivered as one vertical clip animated from your opening frame, or, when the reference cuts too fast or runs too long for a single take, as segmented sources with captions and a timecoded edit list.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/46404d72-9a37-48f5-bae9-8747c58efc10/24b36379-7886-4a02-8123-c97ca9e59c24.png",
+  "iconLocalPath": "_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/46404d72-9a37-48f5-bae9-8747c58efc10/24b36379-7886-4a02-8123-c97ca9e59c24.png"
+}

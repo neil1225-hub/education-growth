@@ -1,0 +1,12 @@
+{
+  "name": "短视频爆款分析+文案仿制",
+  "installedAt": 1791622811691,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2096800104121085952",
+  "description_zh": "短视频爆款分析+文案仿制流水线。对本地抖音/快手/视频号带货短视频做抽帧、离线语音转写、硬字幕识别、爆款归因与100分制评分，汇总为可视化 HTML/PDF 总览；并基于爆款规律仿制千川投放短视频脚本，含分镜表、口播文稿、封面文案与评论区引导。全程本地运行、数据不出本机、无需付费 API。",
+  "description_en": "A local-first pipeline that analyzes Douyin/Kuaishou/WeChat e-commerce videos (frame sampling, offline ASR, hardcoded-subtitle OCR, viral attribution, 100-point scoring) into an HTML/PDF report, then replicates the patterns into Qianchuan ad scripts with shot lists, voiceover text, covers and comment prompts. Runs fully offline, no paid API.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/954a2bde-cfb3-4b98-bf94-46683c3b61ea/835989a1-7e96-49ad-ba6e-093492507fd3.png",
+  "iconLocalPath": "_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/954a2bde-cfb3-4b98-bf94-46683c3b61ea/835989a1-7e96-49ad-ba6e-093492507fd3.png"
+}

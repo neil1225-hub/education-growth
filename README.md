@@ -115,3 +115,19 @@ MIT — see [LICENSE](LICENSE).
 | [`wechat-search`](skills/wechat-search/SKILL.md) | 公众号爆款查询（需自备 API Key） |
 
 安装与配置见 [`INSTALL.md`](INSTALL.md)。第三方组件保留原作者署名与许可说明。
+
+---
+
+## 短视频拆解与教育话术 Skill 包 / Short-Video Teardown & Education Script Skills
+
+2026-12-30 新增 5 个（公开版已脱敏：不含公司品牌、内部数据、人名与本机路径）：
+
+| Skill | 干嘛的 What it does | 适用场景 When to use |
+|---|---|---|
+| [`douyin-video-extract`](skills/douyin-video-extract/SKILL.md) | 抖音视频拆解：解析短链、拉作品详情与互动数据、下载竖屏原片、三层提取逐句文案（官方字幕轨/ASR/花字 OCR），产出带时间戳文案与 HTML+Markdown 拆解报告 | 发来抖音链接要求拆解视频、提取文案、扒字幕、分析爆款 |
+| [`competitor-research`](skills/competitor-research/SKILL.md) | 竞品研究：按固定 10 维框架梳理竞品账号矩阵、爆款素材、卖点话术、定价、课程形态与评论区洞察，产出可复用竞品档案 | 梳理竞品、竞品分析、对比别家怎么做、沉淀竞品卖点话术 |
+| [`short-video-viral-replica`](skills/short-video-viral-replica/SKILL.md) | 短视频爆款分析+文案仿制：本地视频抽帧、离线 ASR、硬字幕识别、爆款归因与 100 分评分，汇总 HTML/PDF，并仿制千川投放脚本（分镜/口播/封面/评论区引导），全程本地运行 | 分析本地对标视频、提取口播文案、仿制带货短视频脚本 |
+| [`viral-video-teardown-remake`](skills/viral-video-teardown-remake/SKILL.md) | 爆款视频拆解复刻：拆一条爆款的结构（钩子/中段/转化），再按自己的选题复刻分镜、口播与成片/分段素材 | 给爆款视频或截图，要求拆解为什么火、复刻一条、二创 |
+| [`edu-anchor-script`](skills/edu-anchor-script/SKILL.md) | 教育主播话术生成器：10 分钟一轮、8 段闭环、素人口吻的 K12 合规直播循环话术，内置合规红线与违禁词检查 | 写/改教育产品直播话术、主播脚本、循环话术 |
+
+安装：`npx skills add neil1225-hub/education-growth`，或复制 `skills/` 下对应文件夹到 Agent 的 skills 目录。部分 skill 需自备依赖/API Key，见各 SKILL.md 说明。第三方组件保留原作者署名。
