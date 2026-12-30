@@ -97,3 +97,21 @@ python3 skills/douyin-live-compliance-check/scripts/compliance_check.py --file s
 ## License / 许可
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+## K12 监控 Skill 包 / K12 Monitoring Skills
+
+2026-12-30 新增 7 个（公开版已脱敏：不含业务日报、内部基准、人名与本机路径）：
+
+| Skill | 用途 |
+|---|---|
+| [`feigua-douyin-rank`](skills/feigua-douyin-rank/SKILL.md) | 飞瓜抖音公开榜单抓取 |
+| [`edu-growth-kb`](skills/edu-growth-kb/SKILL.md) | 教育增长运营知识库方法论（不含日报） |
+| [`bi-dashboard-theme`](skills/bi-dashboard-theme/SKILL.md) | BI 看板主题规范 |
+| [`leadership-reporting-rules`](skills/leadership-reporting-rules/SKILL.md) | 汇报铁律（通用版） |
+| [`douyin-crawl`](skills/douyin-crawl/SKILL.md) | 抖音单作品解析（基于开源项目，见其 README） |
+| [`wechat-article-search`](skills/wechat-article-search/SKILL.md) | 公众号文章搜索 |
+| [`wechat-search`](skills/wechat-search/SKILL.md) | 公众号爆款查询（需自备 API Key） |
+
+安装与配置见 [`INSTALL.md`](INSTALL.md)。第三方组件保留原作者署名与许可说明。
